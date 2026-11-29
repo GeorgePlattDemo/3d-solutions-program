@@ -1,7 +1,7 @@
 {
   "bucket_basis": "UTC_START_OF_10080_SECOND_RAILWAY_BUCKET_APPROXIMATE",
   "publication": "scheduled",
-  "retrieved_at": "2026-11-28T14:09:13+00:00",
+  "retrieved_at": "2026-11-29T13:28:51+00:00",
   "rows": [
     {
       "store_requests": 35,
@@ -187,6 +187,11 @@
       "store_requests": 11,
       "system_requests": 88,
       "utc_bucket_date": "2026-11-27"
+    },
+    {
+      "store_requests": 51,
+      "system_requests": 198,
+      "utc_bucket_date": "2026-11-28"
     }
   ],
   "schema_version": 2,
