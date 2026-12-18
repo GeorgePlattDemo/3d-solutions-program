@@ -1,10 +1,16 @@
 # 3D Solutions Program
 
+*Global Intelligence. Local Manufacturing. Individual Control.*
+
 **Information now travels efficiently. Wood still doesn’t.**
 
 **Can better-defined demand make a small amount of manufacturing worthwhile in an existing local yard, and turn more ideas into projects and more work into local income?**
 
 3D Solutions LLC · Greensboro, North Carolina
+
+Scan-to-Build starts with a person, a tape measure and a question. What can a nearby lumberyard supply, at what price, and what work will I need to do myself? The useful time to find out is while the board is still on the rack.
+
+[Try the demonstration](https://system-candidate-production.up.railway.app/) · [Read the research prospectus (PDF)](research/Scan-to-Build-Research-Prospectus-Sixth-Edition-Revision-4.pdf) · [Read the Charlotte study and evidence](research/Charlotte-Report-and-Evidence.md) · [Find your question](#find-your-question)
 
 ## The North Carolina question
 
@@ -54,6 +60,16 @@ A defined request moves through the application to Store evaluation, material se
 
 The tools and controls are familiar. The change is where job preparation happens — and how often.
 
+### What changes when one shelf moves?
+
+Industrial manufacturing learned to share the cost of making identical things. Can we also share the cost of knowing how to make different ones?
+
+In the alcove demonstration, raising the top shelf one inch moved four drill marks and left sixteen fixed. Both pine estimates came to $376.27. The price alone could not tell you which design the yard had evaluated. Change to cherry and the simulated yard explains why it cannot quote the job. Its catalog has no suitable shelf board.
+
+We are developing optional AI guidance for [STB Helper](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/AI-ASSISTED-INTAKE.md). Could it help a first-time builder spot a missing measurement or understand a refusal? The customer confirms the requirements. The software recalculates the parts. The supplier independently evaluates the revision. Only the customer can approve a substitution or accept an offer.
+
+The December 17, 2026 demonstration used no live AI. Its recorded answers give researchers a way to check whether an assistant preserves the customer’s choices.
+
 ## What would make it worthwhile
 
 The smallest useful cell is set by actual requests and the full cost of supplying them: material, clarification, preparation, handling, programming, processing, inspection, people, maintenance, investment, space, and realistic utilization. Compare the **same required result** with a yard service, manual operation, local shop, supplier, or standard product that may serve the customer better.
@@ -81,6 +97,27 @@ The application demonstrates the digital definition-to-manufacturing path. Store
 - [Evidence](EVIDENCE.md) connects the North Carolina record, manufacturing research, patents, and digital implementation to their sources.
 - [▶ View application activity](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/application-activity-data/APPLICATION-ACTIVITY.md) — Daily System and Store requests, showing how often the demonstration and its evaluation service are exercised.
 - [Supervised Laboratory Dimensional Cell Trial](SUPERVISED-LABORATORY-CELL-TRIAL.md) defines the candidate machine, supervised physical qualification, comparisons, and full-job economics.
+
+### Find your question
+
+The [research prospectus](research/Scan-to-Build-Research-Prospectus-Sixth-Edition-Revision-4.pdf) (Sixth Edition, Revision 4 · December 2026) includes a full reader guide on page 3.
+
+| Question | Prospectus pages |
+| --- | --- |
+| How does a measurement become a request the yard can evaluate? | 1–5, 17–21 |
+| Who can afford the service, reach the yard and finish the work? Could repair reduce waste? | 6–7, 31 |
+| What do existing services and manufacturing systems already do? | 8–16 |
+| How would a machine position the wood, and what would a facility have to verify? | 22–24, 29 |
+| Can I follow a shelf change, adapt a published plan or reproduce a result? | 25–28, 32, 57–58 |
+| How do the issued claims relate to earlier equipment and later manufacturing workflows? | 33–35, 53–56 |
+| What could the work mean for North Carolina suppliers, workers and educators? | 30, 36–41 |
+| How would a yard compare preparation time, full cost and demand? | 42–47 |
+| How would we test whether AI assistance preserves the customer’s requirements? | 21, 25, 48 |
+| What could a partner contribute, and who would be responsible? | 49–52 |
+
+The [UNC Charlotte student study through Riipen](research/Charlotte-Report-and-Evidence.md) was completed December 15, 2026. The [final recommendation](research/Charlotte-Report-and-Evidence.md#report--pdf-page-46) calls for one supported job, a willing independent yard with records of current demand and a lead who agrees to coordinate the review. The [outreach record](research/Charlotte-Report-and-Evidence.md#part-ii) follows the report. Physical trials would follow a separate decision.
+
+The proposed University of Georgia ecology project asks whether local production could widen access and reduce resource use. A yard that shortens a freight route may still be hard to reach without a car. The Riipen match was unconfirmed as of December 18, 2026. No findings were available.
 
 ## Bring a real case
 
