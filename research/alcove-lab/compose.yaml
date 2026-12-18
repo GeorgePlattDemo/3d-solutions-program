@@ -1,0 +1,37 @@
+name: scan-to-build-research
+services:
+  store:
+    image: stb-store:alcove-v1
+    pull_policy: never
+    platform: linux/amd64
+    networks: [lab]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/node", "-e", "fetch('http://127.0.0.1:8091/health').then(x=>x.json()).then(x=>process.exit(x.release==='10d36c09ff6e0dac3c098a004821efea81a2b58d'?0:1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  system:
+    image: stb-system:alcove-v1
+    pull_policy: never
+    platform: linux/amd64
+    networks: [lab]
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/node", "-e", "fetch('http://127.0.0.1:8080/').then(r=>process.exit(r.ok?0:1))"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on:
+      store:
+        condition: service_healthy
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+networks:
+  lab:
+    internal: true

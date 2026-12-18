@@ -1,0 +1,42 @@
+name: Verify and release the alcove lab
+on:
+  push:
+    branches: [research/alcove-kit-20261218]
+    paths: ['research/alcove-lab/**', '.github/workflows/alcove-lab.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build from pinned public sources and test a fresh load twice
+        run: bash research/alcove-lab/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alcove-kit
+          path: |
+            dist/Scan-to-Build-Container-Kit.zip
+            dist/Scan-to-Build-Container-Kit.zip.sha256
+          if-no-files-found: error
+  publish:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: alcove-kit
+      - name: Publish verified research kit once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum -c Scan-to-Build-Container-Kit.zip.sha256
+          gh release create alcove-lab-v1 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --latest=false --title "Critical Fit Alcove · Local research kit v1" \
+            --notes "Linux amd64. Verify the ZIP checksum, extract it and follow README.md. Includes two Docker images and three synthetic controls. CI checks Compose startup, replay and recreation. Live AI is off. No physical production authority or validated floor compensation. No agent result is claimed." \
+            Scan-to-Build-Container-Kit.zip Scan-to-Build-Container-Kit.zip.sha256
