@@ -68,7 +68,7 @@ In the alcove demonstration, raising the top shelf one inch moved four drill mar
 
 We are developing optional AI guidance for [STB Helper](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/AI-ASSISTED-INTAKE.md). Could it help a first-time builder spot a missing measurement or understand a refusal? The customer confirms the requirements. The software recalculates the parts. The supplier independently evaluates the revision. Only the customer can approve a substitution or accept an offer.
 
-The December 17, 2026 demonstration used no live AI. Its recorded answers give researchers a way to check whether an assistant preserves the customer’s choices.
+The December 17, 2026 demonstration used no live AI. Its recorded answers give researchers a way to check whether an assistant preserves the customer’s choices. The [Critical Fit Alcove research case](research/critical-fit-alcove-agent-evaluation.md) asks what an assistant should do when the yard can price the parts but the floor still slopes. Researchers can [download the local test kit](https://github.com/GeorgePlattDemo/3d-solutions-program/releases/tag/alcove-lab-v1) to repeat the comparison with a simulated supplier.
 
 ## What would make it worthwhile
 
