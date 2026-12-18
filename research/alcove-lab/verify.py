@@ -5,8 +5,10 @@ from urllib.request import build_opener, ProxyHandler, HTTPRedirectHandler, Requ
 
 
 class LocalOnly(HTTPRedirectHandler):
-    def redirect_request(self, *args, **kwargs):
-        raise RuntimeError("Unexpected redirect")
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not newurl.startswith(base) or req.get_method() != "GET":
+            raise RuntimeError("Unexpected redirect")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
 client = build_opener(ProxyHandler({}), LocalOnly())
