@@ -21,4 +21,4 @@ Run `docker compose down` and close all private windows for that browser profile
 
 ## Scope
 
-SOURCES identifies the source revisions and runtime. The application publishes only the loopback port. Store has no published port. The Compose network is internal. The browser runs outside that network. Keep the test host separate from sensitive systems. This is an evaluation package with no security certification, live AI, physical production authority or independent agent results.
+SOURCES identifies the source revisions and runtime. System and Store share an internal network with no published ports. A third container reuses the System image as a TCP forwarder from 127.0.0.1:8080 to System only. This entry service also joins an ordinary Docker bridge, so the entire environment is not air-gapped. The browser runs outside that network. Keep the test host separate from sensitive systems. This is an evaluation package with no security certification, live AI, physical production authority or independent agent results.

@@ -63,7 +63,10 @@ for trial in 1 2; do
   docker compose up -d --wait --wait-timeout 100
   docker compose ps
   test "$(docker network inspect "${COMPOSE_PROJECT_NAME}_lab" --format '{{.Internal}}')" = true
-  test "$(docker compose port system 8080)" = 127.0.0.1:8080
+  test "$(docker compose port local-entry 8080)" = 127.0.0.1:8080
+  for service in store system; do
+    test "$(docker inspect "$(docker compose ps -q "$service")" --format '{{len .NetworkSettings.Networks}}')" = 1
+  done
   python3 verify.py
   docker compose down
 done
