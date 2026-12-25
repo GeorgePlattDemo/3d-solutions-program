@@ -14,7 +14,7 @@ What can a nearby lumberyard supply using its existing wood and a modest, regist
 The customer's confirmed definition drives registered operation planning and virtual execution. Controller-specific physical execution remains to be established. No redrawing the project. No separate CAD/CAM programming for each order.  
 The useful time to find out is while the board is still on the rack.
 
-▶ [Try the current System demonstration](https://georgeplattdemo.github.io/scan-to-build-review/) · [Research prospectus (PDF)](link) · [UNC Charlotte study and evidence](link) · [Explore the engineering](link) · [Find your question](#find-your-question)
+▶ [Try the current System demonstration](https://georgeplattdemo.github.io/scan-to-build-review/) · [Research prospectus (PDF)](research/Scan-to-Build-Research-Prospectus-Sixth-Edition-Revision-4.pdf) · [UNC Charlotte study and evidence](research/Charlotte-Report-and-Evidence.md) · [Explore the engineering](EVIDENCE.md) · [Find your question](#find-your-question)
 
 Today this is a working digital demonstration with modeled prices and machine time. It carries a definition through to a virtual replay. No controller or physical machine has executed one (`physicalRelease` remains false), and uploading your own scan or sketch is not yet built. The frozen architectural package remains available as historical reference; the current System application is the working foundational implementation.
 
@@ -257,4 +257,4 @@ Bring a case, question, or observation, or share these repositories with someone
 
 Information before atoms. NO BLOOD ON WOOD.
 
-Maintainers: [AGENTS.md](AGENTS.md) · [Shared definitions](link)
+Maintainers: [AGENTS.md](AGENTS.md) · [Shared definitions](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/DEFINITIONS.md)
