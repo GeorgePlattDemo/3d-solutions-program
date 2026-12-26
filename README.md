@@ -27,7 +27,7 @@ Start with the map and the journey; follow the full research proposition or ente
 3. [Research Prospectus — Seventh Edition](research/Scan-to-Build-Research-Prospectus-Seventh-Edition.pdf) — the full research proposition (65 pages).
 4. [North Carolina Coordination Opportunity](research/Scan-to-Build-NC-Coordination-Opportunity.pdf) — the outreach record, proposed assessment and completed 2026 UNC Charlotte study (87 pages).
 5. [Master Document Index and Reading Guide](01-MASTER-DOCUMENT-INDEX.md) — the linked research, engineering and working software, in reading order and by discipline.
-6. [Definitions](docs/DEFINITIONS.md) — proposed comprehensive vocabulary and governance for Levels 0–3; [System definitions](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/DEFINITIONS.md) remain the current authority.
+6. [Definitions](docs/DEFINITIONS.md) — controlling common vocabulary and governance for Levels 0–3.
 
 ## Why North Carolina?
 
@@ -268,4 +268,4 @@ Bring a case, question, or observation, or share these repositories with someone
 
 Information before atoms. NO BLOOD ON WOOD.
 
-Maintainers: [AGENTS.md](AGENTS.md) · [Shared definitions](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/DEFINITIONS.md)
+Maintainers: [AGENTS.md](AGENTS.md) · [Shared definitions](docs/DEFINITIONS.md)
