@@ -4,7 +4,7 @@ Global Intelligence. Local Manufacturing. Individual Control.
 
 3D Solutions LLC · Greensboro, North Carolina · 25 December 2026
 
-Proposed Program-wide definitions release · Review candidate · STB-DEFINITIONS-2.0-DRAFT
+Controlling Program-wide definitions release · STB-DEFINITIONS-2.0
 
 ## 0. Start here: what this document controls
 
@@ -18,9 +18,9 @@ A home is the eventual beneficiary of a network of independently capable partici
 
 ### Adoption and custody
 
-This is a draft of a new architecture-level semantic authority, not an adopted change to the repositories. Existing System, Store, User-1, and Program governance, contracts, release pins and executable behavior remain in force until an expressly authorized migration. In particular, System currently owns the sole shared `docs/DEFINITIONS.md` under rule 5 of the common AGENTS instructions. Publication of this draft without reconciling those instructions would create competing authorities. Do not use this draft to repin a running application, expand a machine envelope, change a legal obligation, authorize a commercial act, relax a test or edit a protected README.
+This release establishes Program as the sole controlling source of common vocabulary and cross-generation invariants upon publication on Program main. Do not merge its activation PR before all four consumer repositories (System, Store Zero, User-1 and Store One) have integrated the matching conditional Rule 5 and reviewed their affected links, local profiles, tests and source registers. Until that publication, the existing [System definitions](https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md) remain controlling; this review branch alone has no effect on them. After activation, the three original full copies and the copied governance/specifications remain exact historical or compatibility specimens, not additional authorities. This migration does not adopt an unimplemented feature, repin a running application, expand a machine envelope, establish legal compliance, authorize a commercial act, relax a test or grant physical release.
 
-After adoption, Program owns the common meaning of terms and cross-generation invariants. The individual applications own their implementation and the meaning of their versioned local interfaces within those invariants. Each participating provider retains authority over its own facts and offers. A legal or safety obligation applicable to the activity takes precedence over a Program definition. No internal glossary, terms-of-service clause or model instruction can confer a license, legal title, regulatory exemption or physical execution authority.
+Program owns the common meaning of terms and cross-generation invariants. The individual applications own their implementation and the meaning of their versioned local interfaces within those invariants. Each participating provider retains authority over its own facts and offers. A legal or safety obligation applicable to the activity takes precedence over a Program definition. No internal glossary, terms-of-service clause or model instruction can confer a license, legal title, regulatory exemption or physical execution authority.
 
 The governing source order is:
 
@@ -324,7 +324,7 @@ Separate availability from qualification and qualification from authority. A yar
 
 ## 6. Privacy, data custody, identity and security
 
-Existing User-1 sovereignty and shared-outcome contracts give the starting posture: keep everything private by default; the individual controls what is disclosed and why; retain the project history when a provider changes. The following requirements are proposed cross-generation operating rules, not claims of legal compliance or deployed security.
+Existing User-1 sovereignty and shared-outcome contracts give the starting posture: keep everything private by default; the individual controls what is disclosed and why; retain the project history when a provider changes. The following are cross-generation operating requirements, not claims of legal compliance or deployed security.
 
 ### 6.1 Meanings and boundaries
 
@@ -385,7 +385,7 @@ Existing User-1 sovereignty and shared-outcome contracts give the starting postu
 | Publish a case card / social post | Independently previewed reduced record, no link back to private home file | Separate explicit audience approval and redisclosure notice |
 | Transfer building record to new owner | Deliberately selected building records; exclude personal/occupancy/payment details and restricted originals unless separately authorized | Verify successor authority and rights, preserve scope |
 
-The preview and the bytes on the wire must agree. At send, recheck identity, purpose, recipient, fields, revision, expiry, permissions and protected action. If any differs, stop and re-preview rather than transmit and apologize. No recipient may treat the scoped package as a new lead database or unrelated model-training corpus under an ordinary service grant. No automatic reuse for advertising, resale, model training or unrelated product development under a quote/service permission. These are proposed STB restrictions; they must be reflected in applicable contracts, provider selection, controls and enforcement.
+The preview and the bytes on the wire must agree. At send, recheck identity, purpose, recipient, fields, revision, expiry, permissions and protected action. If any differs, stop and re-preview rather than transmit and apologize. No recipient may treat the scoped package as a new lead database or unrelated model-training corpus under an ordinary service grant. No automatic reuse for advertising, resale, model training or unrelated product development under a quote/service permission. These are STB operating requirements; they must be reflected in applicable contracts, provider selection, controls and enforcement.
 
 ### 6.3 Production privacy and security acceptance
 
@@ -497,7 +497,7 @@ At every stage record input facts, expected behavior, model and tool revisions, 
 | Term | Definition |
 | --- | --- |
 | Interoperability | Ability of independently implemented participants to exchange and use defined information without changing its meaning or requiring reconstruction. Matching JSON shapes alone is insufficient. |
-| Semantic contract | Versioned meanings, units, scope, authority, allowed transitions and failure behavior shared by participants. Program defines common meaning after adoption; operative schemas and implementations remain owned at the applicable boundary. |
+| Semantic contract | Versioned meanings, units, scope, authority, allowed transitions and failure behavior shared by participants. Program defines common meaning; operative schemas and implementations remain owned at the applicable boundary. |
 | Wire contract | Exact transport payload, schema version, required fields, identity, method, error semantics and correlation expectations. A new UI must not silently alter it. |
 | Conformance profile | Named subset of requirements for a stage or capability; identifies the authoritative revision, allowable optional fields, required behavior and test suite. Not a redefined glossary. |
 | Schema version / compatibility | An identified accepted representation and explicitly tested upgrade/downgrade behavior. Reject unknown incompatible versions instead of assuming missing fields. |
@@ -737,7 +737,7 @@ The pattern to borrow is modular authority, minimization, reusable source record
 
 The source below is the entire System definition document at commit `d2686cd01a52fa1c14a8cc03eed220e63832a294`, Git blob `8c9ecaae571b9063415ad3e425cda546d83649f8`, also byte-identical in the reviewed User-1 and Store One mains. All substantive original lines are retained, in their original order; headings are nested and relative URLs resolve to the pinned System source. No geometry, arithmetic, enum, operation, fixture, price or safety rule has been revised or deleted. Read the original on [GitHub](https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md).
 
-Scope: the opening text and “One definitions authority” entry below state the existing predecessor governance, not a second proposed authority. The current System behaviors, references to specific source paths, trail labels, account/demo names, Q calculations, checkout and integrated proof are scoped to the existing Zero application and its pinned Store. Universal shared semantic terms and adopted engineering requirements remain the inherited technical vocabulary; do not turn implementation-specific example values into requirements for G1–G3. Historical evidence and future work retain their original classification. The new authority model in §0 applies only after explicit coordinated adoption, and §13 maps known conflicts.
+Scope: the opening text and “One definitions authority” entry below state the existing predecessor governance, not a second current authority. The current System behaviors, references to specific source paths, trail labels, account/demo names, Q calculations, checkout and integrated proof are scoped to the existing Zero application and its pinned Store. Universal shared semantic terms and adopted engineering requirements remain the inherited technical vocabulary; do not turn implementation-specific example values into requirements for G1–G3. Historical evidence and future work retain their original classification. The authority model in §0 governs after the documented activation, and §13 maps known conflicts.
 
 | Existing section | Meaning and scope |
 | --- | --- |
@@ -1669,10 +1669,10 @@ These are Store-owned. A change in a yard word does not rewrite a job.
 
 ### 13.1 One definitions authority with multiple readers
 
-Proposed after adoption:
+Controlling upon activation as defined in §0:
 
 - Program owns the living common vocabulary and the cross-generation invariants in this document. The full document is the single controlling source for common meanings. Program retains the research proposition, evidence, source definitions and research questions. It never operates a second price engine, catalog, planner, physical controller, or independent provider decision.
-- Each application generation's `DEFINITIONS.md` becomes a concise, pinned local reading profile containing the definitions it actually uses (prefer verbatim excerpts produced from an approved Program revision), generation-specific labels, local interface names, field-level semantics, ownership, tests, evidence and reference links. It must identify the Program definition version/digest and not independently paraphrase governing terms. Runtime specs, schemas, domain math and configurations remain with their responsible implementation.
+- Each application generation maintains a concise, pinned local reading profile containing the definitions it actually uses (prefer verbatim excerpts produced from an approved Program revision), generation-specific labels, local interface names, field-level semantics, ownership, tests, evidence and reference links. It must identify the Program definition version/digest and not independently paraphrase governing terms. Runtime specs, schemas, domain math and configurations remain with their responsible implementation.
 - System/G0 retains the precise operating meanings for the original application, commercial demo and manufacturing language, plus the exact historical reference specimen. Store Zero owns its catalog, evaluation, engineering model and refusal codes. User-1/Store One own their versioned scoped disclosure, record, StorePort and runtime contracts. G2/G3 profiles are proposals only until work begins.
 - A Stage profile can add words local to its own context (e.g., ID of a specific test fixture or machine envelope), not change shared meaning. Send a proposed common definition upstream for deliberate review. Never use a shorter local profile to delete a governing requirement, make a wider grant or replace a refusal.
 - The source of an authority claim travels with it. Definitions are versioned, implementations pin a revision, and migration changes the pin only after compatibility, conformance and ownership review. The original stage remains reproducible on its original revision; new releases are not obliged to call an older provider live merely to obtain a test.
@@ -1680,11 +1680,11 @@ Proposed after adoption:
 
 Candidate stable term identifiers or a generated, machine-readable term index can be added later when there is a demonstrated consumer. Do not invent a second authoritative data dictionary merely to satisfy a tooling fashion. A lightweight profile register should initially reference document section/term, owner, authority category, exact version and affected tests. Contract schemas remain owned by the appropriate interface and refer to the definitions rather than duplicate them. Use a documented canonical hash or Git blob identity for the shared definition artifact, not a runtime price hash.
 
-### 13.2 Specific decisions before migration
+### 13.2 Reconciliation decisions and preserved predecessor semantics
 
-| Issue found in current source | Preserve | Proposed reconciliation |
+| Issue found in predecessor source | Preserve | Governing reconciliation |
 | --- | --- | --- |
-| System rule 5 and System-only responsibility explicitly make `docs/DEFINITIONS.md` sole shared authority; matching copies in User-1 and Store One | Exact existing instructions and original file identities until coordinated review | Adopt one Program-level authority for shared terms, preserve each implementation's decision/domain responsibilities and local contract authority. Update only the necessary inconsistent references with explicit authorization in all affected governance documents. Do not leave both documents claiming sole authority. |
+| System rule 5 and System-only responsibility explicitly make `docs/DEFINITIONS.md` sole shared authority; matching copies in User-1 and Store One | Exact predecessor instructions and original file identities | Program is the one common authority from activation; each implementation retains decision/domain responsibilities and local contract authority. Matching Rule 5 must be integrated in each active consumer before activation. Dated snapshots do not govern new work. |
 | User 1 entry in old glossary means one demonstration account | Original meaning and fixture identity for Zero | In common docs use “User-1” for the G1 application/repository, “G0 demonstration account” for original fixture. No account/authentication claim inferred. |
 | “Shared Home” is original project library, not a persistent digital home twin | Existing navigation and source meaning | Qualify as “G0 Shared Home”; new home record/digital twin meanings serve G1–G3. |
 | Legacy “Stages 1–4” means Store/cell evidence levels | Machine evidence levels and authority | Use G0–G3 or progression step 1–4 for application generations. No implication that an ecosystem stage establishes physical machine evidence. |
@@ -1697,13 +1697,13 @@ Candidate stable term identifiers or a generated, machine-readable term index ca
 
 ### 13.3 Migration sequence — add the good material before removing anything
 
-0. Approve the content and authority-transfer decision separately from any filesystem/repository writes. Identify exact current mains, authorized paths, ownership, protected instructions, existing PRs and current published releases. Resolve whether the proposed master belongs at Program `docs/DEFINITIONS.md` or another single owner-approved path; choose one canonical URL.
-1. Preserve the unchanged System definition blob, both matching copies, both status docs, source register and current research documents. The inherited section in this candidate keeps every substantive line; original source remains independently retrievable by exact identity. Save a mapping of original sections/anchors and consumers.
-2. Publish the full Program glossary, Seventh Edition prospectus and Master Document Index only after owner approval of paths and contents. Add direct verified links to these from the Program research entry, taking care not to change protected READMEs without scope. Keep the R11 private review materials private.
+0. Approve the content and authority-transfer decision separately from any filesystem/repository writes. Identify exact current mains, authorized paths, ownership, protected instructions, existing PRs and current published releases. The owner selected Program `docs/DEFINITIONS.md` as the single canonical destination.
+1. Preserve the unchanged System definition blob, both matching copies, both status docs, source register and current research documents. The inherited section in this release keeps every substantive line; original source remains independently retrievable by exact identity. Save a mapping of original sections/anchors and consumers.
+2. The full Program glossary, Seventh Edition prospectus and Master Document Index were published on December 26, 2026 in Program PR #25 (glossary initially a review draft). Add direct verified links to these from the Program research entry, taking care not to change protected READMEs without scope. Keep the R11 private review materials private.
 3. Amend the explicit authority clauses in affected Program, System, Store Zero, User-1 and Store One governance with authorized limited diffs. Check any copied governance notes, source-register file hashes, README links, AGENTS load order, existing pins and CI. If some must remain frozen for a historical release, retain a dated reference profile rather than silently rewriting its history.
 4. Populate generation/role-specific profiles before extracting local-only details from the full master. A profile identifies: Program definition release, local terms and sources, domain authority, required contracts and pins, local examples and current evidence, exact conformance tests, and remaining limitations. Identify every migrated or retained term by source anchor. Do not shorten by dropping requirements. The source terms can be quoted verbatim from the master or linked; wherever a copy is required offline, verify its identity.
 5. Reconcile executable and documented consumers. Confirm old wire contracts, names, values, failure codes, geometry, stock and pricing are unchanged unless there is a separately approved contract revision. Run negative cases: refused material/capability, stale preview, offer identity mismatch, conflicting measurement, absent AI/transport, user isolation and no physical authority. Old evidence pins retain their meaning. Do not re-pin runtime or regenerate sealed/public evidence just because a glossary moved.
-6. Verify each local link, anchored navigation, defined terms and owners; ensure no obsolete “sole authority” statement remains in a current governing context. Verify actual hosted revisions independently from main, and preserve historical demo links separately. Check tests and source identities; report failures and unrun paths explicitly. Only then present a bounded PR/diff for each authorized repository.
+6. Verify each local link, anchored navigation, defined terms and owners; ensure no obsolete “sole authority” statement remains in a current governing context. Verify actual hosted revisions independently from main, and preserve historical demo links separately. Check tests and source identities; report failures and unrun paths explicitly. Only then present a bounded PR/diff for each authorized repository. Integrate all four conditional consumer PRs before merging the Program activation PR. The activation release line is the common switch; no individual consumer merge activates it.
 7. Cut obsolete duplicative documents or code only after every unique definition, requirement, actual consumer, source, test, historical specimen and permission is accounted for. A removed path needs a retained redirect/reference or verified updated consumers. Code replacement is a separate task with conformance evidence.
 8. Review subsequent common term changes through Program; update affected profiles and tests under their owners. Legacy demonstrators remain pinned for reproducibility. Document target profiles and unverified obligations before G2 or G3 adopts a new protocol or processes real household data.
 

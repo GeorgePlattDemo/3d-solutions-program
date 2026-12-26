@@ -15,7 +15,7 @@ The Research Prospectus is the full research proposition. This index connects th
 - Start with the [one-page map][review-map], then the matching [two-page journey][review-journey].
 - Research proposition: [Seventh Edition, December 25, 2026 (65 pages)][prospectus-seven]. The [Sixth Edition, Revision 4][prospectus-six] remains available as the earlier edition.
 - [North Carolina Coordination Opportunity][outreach] (87 pages): the outreach record, proposed assessment and completed UNC Charlotte study.
-- [Comprehensive Program definitions][program-definitions]: proposed common vocabulary and governance for Levels 0–3; the existing System definitions remain in force until a separately approved authority migration.
+- [Comprehensive Program definitions][program-definitions]: controlling common vocabulary and governance for Levels 0–3.
 - Program's [participation map][participation] supplies durable research work-package identifiers A–L.
 - Repository revision and verification references are recorded in [§10](#10-reproduce-and-challenge-the-work) of this index.
 
@@ -86,7 +86,7 @@ Use the PDF's linked contents and bookmarks, or direct page references in outrea
 
 | No. | Document | What the reader learns |
 |---|---|---|
-| 3.01 | [Shared System definitions (current authority)][definitions] · [Program definitions (proposed)][program-definitions] · [Store One refusal vocabulary][refusals] | Demand, project meaning, authority and fulfillment retain consistent definitions across independently maintained systems and do not silently change when a job crosses a boundary. |
+| 3.01 | [Program definitions (controlling authority)][program-definitions] · [System predecessor definitions (historical)][definitions] · [Store One refusal vocabulary][refusals] | Demand, project meaning, authority and fulfillment retain consistent definitions across independently maintained systems and do not silently change when a job crosses a boundary. |
 | 3.02 | [US Patent 9,720,401 B2][patent-401] | The 2017 issued patent describes consumer home-project ordering and fabrication, including specific physical system requirements as well as computer-mediated functions. |
 | 3.03 | [US Patent 10,768,609 B2][patent-609] | The 2020 related issued grant describes additional claim combinations that must be read with their dependencies and physical requirements. Both grants post-date the 2014 Alice decision; chronology is not a legal conclusion about validity or clearance. |
 | 3.04 | [All 33 claims — Store Zero correspondence][claims] · [Earlier claim-to-architecture crosswalk][review-claims] · [Siemens examiner-citation record][siemens] | The technical correspondence distinguishes implemented digital functions from claimed physical particulars still needing evidence. The Platt patent is examiner-cited in the identified Siemens application; citation alone does not establish the rejection grounds or commercial relationship. |
@@ -278,7 +278,7 @@ Information before atoms.
 [institutional-study]: https://github.com/GeorgePlattDemo/scan-to-build-review/blob/main/docs/INSTITUTIONAL_STUDY_LAYER.md
 [future-review]: https://github.com/GeorgePlattDemo/scan-to-build-review/blob/main/docs/FUTURE_RESEARCH_AND_IP_REVIEW_AREAS.md
 [system]: https://github.com/GeorgePlattDemo/new-system
-[definitions]: https://github.com/GeorgePlattDemo/new-system/blob/main/docs/DEFINITIONS.md
+[definitions]: https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md
 [system-master]: https://github.com/GeorgePlattDemo/new-system/blob/main/SYSTEM-MASTER.md
 [commercial-sequence]: https://github.com/GeorgePlattDemo/new-system/blob/main/docs/commercial-sequence-template.md
 [ai-intake]: https://github.com/GeorgePlattDemo/new-system/blob/main/docs/AI-ASSISTED-INTAKE.md
