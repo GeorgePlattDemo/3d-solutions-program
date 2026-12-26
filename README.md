@@ -14,9 +14,20 @@ What can a nearby lumberyard supply using its existing wood and a modest, regist
 The customer's confirmed definition drives registered operation planning and virtual execution. Controller-specific physical execution remains to be established. No redrawing the project. No separate CAD/CAM programming for each order.  
 The useful time to find out is while the board is still on the rack.
 
-▶ [Try the current System demonstration](https://georgeplattdemo.github.io/scan-to-build-review/) · [Research prospectus (PDF)](research/Scan-to-Build-Research-Prospectus-Sixth-Edition-Revision-4.pdf) · [UNC Charlotte study and evidence](research/Charlotte-Report-and-Evidence.md) · [Explore the engineering](EVIDENCE.md) · [Find your question](#find-your-question)
+▶ [Try the current System demonstration](https://system-candidate-production.up.railway.app/) · [Research prospectus (PDF)](research/Scan-to-Build-Research-Prospectus-Seventh-Edition.pdf) · [UNC Charlotte study and evidence](research/Charlotte-Report-and-Evidence.md) · [Explore the engineering](EVIDENCE.md) · [Find your question](#find-your-question)
 
-Today this is a working digital demonstration with modeled prices and machine time. It carries a definition through to a virtual replay. No controller or physical machine has executed one (`physicalRelease` remains false), and uploading your own scan or sketch is not yet built. The frozen architectural package remains available as historical reference; the current System application is the working foundational implementation.
+Today this is a working digital demonstration with modeled prices and machine time. It carries a definition through to a virtual replay. No controller or physical machine has executed one (`physicalRelease` remains false), and uploading your own scan or sketch is not yet built. The [frozen architectural package](https://georgeplattdemo.github.io/scan-to-build-review/) remains available as historical reference; the current System application is the working foundational implementation.
+
+### Reading order
+
+Start with the map and the journey; follow the full research proposition or enter at the part that concerns you.
+
+1. [Scan-to-Build in one page](https://github.com/GeorgePlattDemo/scan-to-build-review/blob/main/scan_to_build_review_map.pdf) — the relationships in one view.
+2. [From Idea to Installed Object](https://github.com/GeorgePlattDemo/scan-to-build-review/blob/main/FROM_IDEA_TO_INSTALLED_OBJECT.pdf) — the two-page journey from a household need to an answerable project.
+3. [Research Prospectus — Seventh Edition](research/Scan-to-Build-Research-Prospectus-Seventh-Edition.pdf) — the full research proposition (65 pages).
+4. [North Carolina Coordination Opportunity](research/Scan-to-Build-NC-Coordination-Opportunity.pdf) — the outreach record, proposed assessment and completed 2026 UNC Charlotte study (87 pages).
+5. [Master Document Index and Reading Guide](01-MASTER-DOCUMENT-INDEX.md) — the linked research, engineering and working software, in reading order and by discipline.
+6. [Definitions](docs/DEFINITIONS.md) — proposed comprehensive vocabulary and governance for Levels 0–3; [System definitions](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/DEFINITIONS.md) remain the current authority.
 
 ## Why North Carolina?
 
@@ -195,20 +206,20 @@ Evidence connects the North Carolina record, manufacturing research, patents and
 
 ## Find your question
 
-The research prospectus (Sixth Edition, Revision 4 · December 2026) includes a full reader guide on page 3.
+The [research prospectus (Seventh Edition · December 25, 2026)](research/Scan-to-Build-Research-Prospectus-Seventh-Edition.pdf) includes a full reader guide on pages 3–4.
 
 | Question | Prospectus pages | Try or inspect |
 |----------|------------------|----------------|
-| How does a measurement become a request the yard can evaluate? | 1–5, 17–21 | Application |
-| Who can afford the service, reach the yard and finish the work? Could repair reduce waste? | 6–7, 31 | Charlotte study |
-| What do existing services and manufacturing systems already do? | 8–16 | Evidence |
-| How would a machine position the wood, and what would a facility have to verify? | 22–24, 29 | Cell trial |
-| Can I follow a shelf change, adapt a published plan or reproduce a result? | 25–28, 32, 57–58 | Test kit |
-| How do the issued claims relate to earlier equipment and later manufacturing workflows? | 33–35, 53–56 | Claim correspondence |
-| What could the work mean for North Carolina suppliers, workers and educators? | 30, 36–41 | Evidence |
-| How would a yard compare preparation time, full cost and demand? | 42–47 | Cell trial |
-| How would we test whether AI assistance preserves the customer's requirements? | 21, 25, 48 | Research case |
-| What could a partner contribute, and who would be responsible? | 49–52 | Start a conversation |
+| How does a measurement become a request the yard can evaluate? | 1–6, 18–24 | Application |
+| Who can afford the service, reach the yard and finish the work? Could repair reduce waste? | 7–8, 34 | Charlotte study |
+| What do existing services and manufacturing systems already do? | 9–17 | Evidence |
+| How would a machine position the wood, and what would a facility have to verify? | 25–27, 32 | Cell trial |
+| Can I follow a shelf change, adapt a published plan or reproduce a result? | 28–32, 63–64 | Test kit |
+| How do the issued claims relate to earlier equipment and later manufacturing workflows? | 37–39, 59–62 | Claim correspondence |
+| What could the work mean for North Carolina suppliers, workers and educators? | 33, 40–46 | Evidence |
+| How would a yard compare preparation time, full cost and demand? | 48–53 | Cell trial |
+| How would we test whether AI assistance preserves the customer's requirements? | 22, 28, 53 | Research case |
+| What could a partner contribute, and who would be responsible? | 54–57 | Start a conversation |
 
 The UNC Charlotte student study through Riipen was completed December 15, 2026. Its final recommendation calls for one supported job, a willing independent yard with records of current demand and a lead who agrees to coordinate the review. The outreach record follows the report. Physical trials would follow a separate decision.
 
