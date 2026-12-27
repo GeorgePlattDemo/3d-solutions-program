@@ -1,0 +1,6 @@
+# George reviews governing requirements, CI and reference changes before merge.
+/.github/ @GeorgePlattDemo
+/AGENTS.md @GeorgePlattDemo
+/docs/DEFINITIONS.md @GeorgePlattDemo
+/docs/contracts/ @GeorgePlattDemo
+/tools/ @GeorgePlattDemo
