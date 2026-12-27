@@ -15,7 +15,8 @@ The Research Prospectus is the full research proposition. This index connects th
 - Start with the [one-page map][review-map], then the matching [two-page journey][review-journey].
 - Research proposition: [Seventh Edition, December 25, 2026 (65 pages)][prospectus-seven]. The [Sixth Edition, Revision 4][prospectus-six] remains available as the earlier edition.
 - [North Carolina Coordination Opportunity][outreach] (87 pages): the outreach record, proposed assessment and completed UNC Charlotte study.
-- [Comprehensive Program definitions][program-definitions]: controlling common vocabulary and governance for Levels 0–3.
+- [Comprehensive Program definitions][program-definitions]: controlling common vocabulary and governance for stages Zero, One and Two.
+- [Three-stage architecture](README.md#ecosystem-map) · [StorePort and evidence](research/ECOSYSTEM-MAP-2026-12-23.md#current-architecture) · [Store Two](https://github.com/GeorgePlattDemo/Store-2) (planned). User-1 retains the home record across both independent supplier stages.
 - Program's [participation map][participation] supplies durable research work-package identifiers A–L.
 - Repository revision and verification references are recorded in [§10](#10-reproduce-and-challenge-the-work) of this index.
 

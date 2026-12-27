@@ -62,7 +62,7 @@ A homeowner wants shelves in an awkward opening beside a fireplace. There is no 
 
 [Demand as Architecture](docs/DEFINITIONS.md) begins with the individual, not the product: incomplete demand can become a system input before it is a SKU, a request for quotation or a finished order. Information moves forward to fulfillment. Knowledge returns to the individual and informs the next need. Physical fulfillment remains unverified.
 
-| Stage | What happens to the same alcove | Digital work today |
+| Research question | What happens to the same alcove | Digital work today |
 |-------|----------------------------------|--------------------|
 | Scan-to-Build | Measurements and choices become a confirmed definition. | Demonstrated |
 | An existing yard | A yard answers from its own stock, charges and limits. | Modeled answers |
@@ -70,7 +70,7 @@ A homeowner wants shelves in an awkward opening beside a fireplace. There is no 
 | Home as a Twin | Modeled virtual Home-1 record retains the definition and prior decisions for later reference. | Fictional Home-1 record |
 | Persistent AI assistance | A later project starts from what is still valid. | Recorded test cases only |
 
-None of these stages has been validated through live physical production or commercial transactions. The architecture can be examined at wider scope while the first service is still being tested. The last two stages may change the economics of later projects if owner-held information remains useful; they are not required to test the first yard service.
+None of these activities has been validated through live physical production or commercial transactions. The architecture can be examined at wider scope while the first service is still being tested. The last two research questions may change the economics of later projects if owner-held information remains useful; they are not required to test the first yard service.
 
 ## Why might the economics be different now?
 
@@ -164,27 +164,15 @@ An assistant may point out a missing measurement or explain a refusal. It must n
 
 Program is the research home: economic thesis, evidence summary, research questions, development direction and public-benefit framing. Implementation repositories are the doing homes.
 
-```
-Program
-Research · evidence · development direction
+| Stage | Applications | What the stage demonstrates |
+| --- | --- | --- |
+| Zero · frozen | [System](https://github.com/GeorgePlattDemo/new-system) and [Store Zero](https://github.com/GeorgePlattDemo/store-zero) | The patented mechanism and deterministic mathematics in the [historical demonstration](https://system-candidate-production.up.railway.app/). |
+| One · modeled | [User-1](https://github.com/GeorgePlattDemo/user-1) and [Store One](https://github.com/GeorgePlattDemo/store-one) | A homeowner discloses one job. An independent yard answers from its own inventory, capabilities, prices and services. |
+| Two · planned | User-1 and [Store Two](https://github.com/GeorgePlattDemo/Store-2) | A wider network of independent yards, mills, manufacturers, logistics providers and qualified trades. The repository is the development destination. Implementation has not begun. |
 
-Level 0  Foundational proof
-         System / Store Zero
+User-1 keeps the same homeowner record across One and Two. Its optional Helper can explain a refusal or suggest a question. Only the owner can approve a measurement, disclosure or offer. Scan ingestion, external utility and manufacturer records, professional services and model providers remain integration opportunities.
 
-Level 1  Operational integration
-         User-1 / Store One
-
-Level 2  Networked fulfillment
-         Independent provider network
-
-Level 3  Whole-home coordination
-         Home as a Twin / Persistent AI
-
-Architectural reference
-         Preserved design history
-```
-
-The stages describe the development progression, not four completed implementations. Each implementation repository is independently understandable and testable while participating through governed interfaces. See the [Master Document Index](01-MASTER-DOCUMENT-INDEX.md) and [Ecosystem Map](research/ECOSYSTEM-MAP-2026-12-23.md) for the connections.
+See the [Master Document Index](01-MASTER-DOCUMENT-INDEX.md) and [Ecosystem Map](research/ECOSYSTEM-MAP-2026-12-23.md) for the connections.
 
 ## What would count as success, or a reason to stop
 
