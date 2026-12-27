@@ -2,7 +2,7 @@
 
 ## Current architecture
 
-The [three stages](../README.md#ecosystem-map) preserve the frozen System and Store Zero demonstration. [User-1](https://github.com/GeorgePlattDemo/user-1) owns one home record. Store One is the modeled independent yard. [Store Two](https://github.com/GeorgePlattDemo/Store-2) is the planned network destination, with no implemented supplier service.
+The [three stages](../README.md#ecosystem-map) preserve the frozen System and Store Zero demonstration. [User-1](https://github.com/GeorgePlattDemo/user-1) owns one home record. Store One is the modeled independent yard. [Store Two](https://github.com/GeorgePlattDemo/Store-2/tree/7c3d941ba8e67977fb9e2da4a571f01d150cb522) runs the shared evaluator with its own fictional operating data. The same selected brace package can receive two offers and one simulated reservation. Deck fulfillment remains an offline illustration. Independent commercial network operation remains open.
 
 Each supplier has its own address and identity. The common versioned StorePort contract carries the approved job and revision, never the home export. Each supplier evaluates its own stock, registered operations, capacity and commercial terms. A budget alone cannot be accepted. Selection binds the supplier, definition, offer, price, terms and expiry. A retry retrieves the same receipt. Physical release remains blocked. Reuse the same conformance tests before adding a provider. No network participant sets another participant’s prices.
 

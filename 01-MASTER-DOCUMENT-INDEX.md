@@ -16,7 +16,8 @@ The Research Prospectus is the full research proposition. This index connects th
 - Research proposition: [Seventh Edition, December 25, 2026 (65 pages)][prospectus-seven]. The [Sixth Edition, Revision 4][prospectus-six] remains available as the earlier edition.
 - [North Carolina Coordination Opportunity][outreach] (87 pages): the outreach record, proposed assessment and completed UNC Charlotte study.
 - [Comprehensive Program definitions][program-definitions]: controlling common vocabulary and governance for stages Zero, One and Two.
-- [Three-stage architecture](README.md#ecosystem-map) · [StorePort and evidence](research/ECOSYSTEM-MAP-2026-12-23.md#current-architecture) · [Store Two](https://github.com/GeorgePlattDemo/Store-2) (planned). User-1 retains the home record across both independent supplier stages.
+- [Three-stage architecture](README.md#ecosystem-map) · [StorePort and evidence](research/ECOSYSTEM-MAP-2026-12-23.md#current-architecture) · [Store Two](https://github.com/GeorgePlattDemo/Store-2/tree/7c3d941ba8e67977fb9e2da4a571f01d150cb522) (local comparison). User-1 retains the home record across both independent supplier stages.
+- [First-build companion](D001-First-Build.pdf) · [Revision H exhibit](https://github.com/GeorgePlattDemo/scan-to-build-review/blob/3002c08ed29cb5a2c35906905d114ba970c3e278/docs/D001-H/README.md) · [Deck economics](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/DECK-CASE.md). Follow a proposed operation from customer need through engineering review to the decision to buy capacity.
 - Program's [participation map][participation] supplies durable research work-package identifiers A–L.
 - Repository revision and verification references are recorded in [§10](#10-reproduce-and-challenge-the-work) of this index.
 
