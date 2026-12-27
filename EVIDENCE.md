@@ -141,6 +141,80 @@ A local duplicate price engine, a manufactured stock answer, a whole-answer cach
 
 One-roller contact states, registered retained-face and kerf relationships, and saw downstroke geometry remain outstanding physical obligations. **Physical admission is BLOCKED.** Controller export, machine restraint, verified travel, guards, inspection, release governance and operator authority remain separately demonstrable. Software verification is not a substitute for any of them. [R1–R4]
 
+## Professional fulfillment and the location of work
+
+*27 December 2026 · Professional fulfillment research (reported practice, published capability, modeled economics and proposed validation)*
+
+The source selections below follow a 27 December 2026 industry research compilation. Its full vendor price estimates, market shares, and modeled order thresholds have not been independently validated. Claims relied on here are tied to their original sources. They do not establish measured Store Two performance.
+
+The companion [Store Two professional-yard package](https://github.com/GeorgePlattDemo/Store-2/pull/2) asks which work a contractor would pay an independent yard to prepare before delivery. Its [deck comparison](https://github.com/GeorgePlattDemo/Store-2/blob/54bfec8ab00df952d0b5fb45eb147cfe5dec9cf9/DECK-CASE.md) and [optional cell adoption pathway](https://github.com/GeorgePlattDemo/Store-2/blob/54bfec8ab00df952d0b5fb45eb147cfe5dec9cf9/STB-CELL-OPT-IN.md) give a modeled comparison and test protocol, not a commissioned implementation.
+
+### How the evidence fits together
+
+Read across each row to see what a reviewer could settle. The patent column concerns the disclosed architecture. The final column identifies the work still open. The sources immediately below supply the supporting record.
+
+| Question | Patent or design origin | Charlotte evidence | Existing practice | Digital evidence and next test |
+|---|---|---|---|---|
+| Can a buyer choose preparation while pricing the job? | Customer choices, estimates and fabrication information | Routine counter work can already be quick. Larger orders carry more gross profit. | Deck planning and post-frame estimating | G1 prices selected services. Ask a contractor to mark up the deck and state a maximum fee. |
+| Which work can leave the site? | Dimensional and sheet processing, part identification | Full-unit cutting and outside stair coordination | Precut framing, component plants and local shops | G0 models bounded work. Compare one labeled bundle with the crew’s best alternative. |
+| Can a requirement survive a change? | A selected design informs fabrication | Takeoffs and specialty entry consume staff time. | Dealer systems and downloadable cut lists | G1 moves four spot positions without changing the total. Check geometry and responsibility after a revision. |
+| When is another machine justified? | The two material paths provide design candidates. | Facility constraints matter. No yard investment case was established. | Existing equipment, referral and outsourcing | G1 can withdraw a modeled capability. Compare distinct lost jobs with a partner quote and available space. |
+| Who benefits and what is saved? | The architecture supplies no measured social or environmental outcome. | Independent-yard baseline and lead remain open. | A repair, a remnant sale or a training opportunity can be examined locally. | Trace who completed the task, who was paid, what material was used and what would otherwise have happened. |
+
+### Charlotte and the question to test
+
+The UNC Charlotte Riipen team’s [15 December 2026 report and outreach record](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/fac8e69d7781d86fa3d1e84b4f9b8438d1952ef2/research/Charlotte-Report-and-Evidence.md) is the primary source for the consultation. The interview was by telephone on 7 December. The supplier remains anonymous.
+
+| Reported evidence | Consequence for the test |
+|---|---|
+| [Respondent A, pp. 16–17](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/fac8e69d7781d86fa3d1e84b4f9b8438d1952ef2/research/Charlotte-Report-and-Evidence.md#L413-L446) described a large contractor and builder supplier with storage, uncommon lengths, specialty products and fulfillment speed. Custom cutting generally involved full units, often called bunks. | Preserve the existing purchasing, stocking and bulk-cutting advantages. Ask which individual parts would merit separate preparation. |
+| [Report p. 17](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/fac8e69d7781d86fa3d1e84b4f9b8438d1952ef2/research/Charlotte-Report-and-Evidence.md#L448-L464) identifies blueprint interpretation, takeoffs, outside stair-component pricing and internal entry. Routine deck counter work was reported at about ten minutes, followed by assembly of the order and delivery coordination. | Time each stage. The interview identifies neither a software brand nor a ten-minute plan upload, structural review or complete delivery cycle. |
+| [Report p. 18](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/fac8e69d7781d86fa3d1e84b4f9b8438d1952ef2/research/Charlotte-Report-and-Evidence.md#L466-L496) links preference for larger packages to absolute gross profit. Complete specifications could ease smaller transactions. [The interview record](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/fac8e69d7781d86fa3d1e84b4f9b8438d1952ef2/research/Charlotte-Report-and-Evidence.md#L1544-L1566) leaves specific declined categories open. | Ask what additional work earns its place on the truck. Measure contribution per constrained hour and facility demands as well as percentage margin. |
+| [Outreach accounting](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/fac8e69d7781d86fa3d1e84b4f9b8438d1952ef2/research/Charlotte-Report-and-Evidence.md#L1398-L1410) records eleven named approaches, four replies or consultations and seven pending at the December 4 cutoff. The anonymous consultation is separate. [Scoping conditions](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/fac8e69d7781d86fa3d1e84b4f9b8438d1952ef2/research/Charlotte-Report-and-Evidence.md#L872-L884) remained open. | Record missing responses as undocumented. A willing independent yard with a baseline and an accepted scoping lead still need to be established. |
+
+The study supplies a reason to compare competent businesses as they operate today. It did not establish that contractors would buy prepared packages, that a counter would require almost no attention or that an independent yard would earn a return.
+
+### Existing commercial capabilities
+
+Publication and product descriptions reviewed for this edition on 27 December 2026. Vendor materials establish what is advertised. They cannot establish installation at the respondent’s business, interoperability with Scan-to-Build or achieved performance.
+
+| Evidence | What a fair comparison must credit |
+|---|---|
+| [Journal of Light Construction on Big Hammer](https://www.jlconline.com/business/free-deck-design-software_o/) and [Simpson Strong-Tie Deck Planner](https://www.strongtie.com/products/go/software/deckplanner) | Consumer deck design has a substantial history. Simpson describes printable submission pages and material lists. Test how much of the resulting information can be retained. |
+| [DeckBuild for lumberyards](https://deckbuild.com/partners/lumberyards) and [material takeoff](https://deckbuild.com/deck-material-takeoff) | The vendor describes builder-specific yard-catalog estimates, drawings and item-numbered takeoffs sent to the yard, board-level cut packing and supplier-filtered exports. Credit that workflow before testing portable requirements, independent offers and verified preparation commitments. |
+| [Kolbe Raiche, The 4-Hour Deck, JLC, May 16, 2025](https://www.jlconline.com/deck-builder/the-4-hour-deck_o/) | The contractor describes off-site modular deck preparation using SketchUp cut lists, TigerStop SawGear and shop jigs. Compare yard preparation against an efficient contractor shop as well as field cutting; the reported project is not a Store Two savings input. |
+| [SmartBuild e-Modeler](https://smartbuildsystems.com/e-modeler/) and [estimating system](https://smartbuildsystems.com/smartbuild-for-pen-and-paper-estimators/) | Customer-facing 3D building input can reach a seller’s workflow. Material calculation, cut lists and proposals are relevant precedents. Compare supported building types and the amount of estimator intervention. |
+| [Builders FirstSource READY-FRAME](https://www.bldr.com/ready-frame) and [Capitol City Lumber, Raleigh](https://www.capitolcitylumber.com/about/woodshop-services/) | Off-site precutting, identification and bundling are commercial services. A local shop also advertises custom cutting. Obtain comparable scope, turnaround, exclusions and responsibility for errors. |
+| [MiTek BLADE operating manual](https://www.mitek-us.com/wp-content/uploads/uploadedFiles/_RedesignSite/Content/documents/machinery/manuals/MACH-%20EQUIP-%20blade%20operation.pdf#page=64) and [TigerStop TigerFence](https://www.tigerstop.com/products/tigerfence/) | Component processing and downloadable cut lists already exist. Establish which geometry, labels, revisions and exceptions survive a particular equipment interface. |
+| [ECI Spruce](https://www.ecisolutions.com/products/building-materials-software/), [Epicor BisTrack API](https://www.epicor.com/en-us/products/enterprise-resource-planning-erp/bistrack/bistrack-api/) and [DMSi Agility](https://www.dmsi.com/products/agility-erp/) | Dealer systems cover sales, stock, purchasing, production and accounting in differing combinations. Verify the installed edition, permissions, identifier mapping, update latency and failed-write recovery at each yard. |
+| [Cortecloud](https://www.cortecloud.com.br/) | A customer can obtain panel, hardware and processing estimates through a service-center platform. Compare a real digital ordering pathway where applicable. No scale claim is needed. |
+
+For an independent yard, ask how an emailed list becomes a ticket and who revises it. For a regional dealer, follow transfers, contractor pricing, dispatch and returns across branches. For an integrated supplier, request the existing component package and determine what already reaches production. Across all three, follow one board from supplier lot through receipt, nominal and actual dimensions, grade, treatment, parent allocation, cuts, remnant, bundle and delivery. Distinguish inventory on order from stock received and available. A local purchase address alone does not establish forest origin.
+
+Classify lost work from actual records. Separate insufficient specification, unsuitable stock, machinery limits, unavailable labor, delivery constraints, credit, liability, minimum charges, a customer’s decision and an unanswered inquiry. Seek the reason from the party who made the decision. A refusal count alone cannot estimate a market.
+
+### Workforce evidence and its limits
+
+George Platt recalls that well over 40% of yards he visited during ten years expressed reluctance to train a cutting specialist whom a contractor customer might recruit. This is the inventor’s retrospective account. There is no documented sampling frame, denominator or independently confirmed hiring rate. The percentage describes his recollection of expressed concern.
+
+The U.S. Bureau of Labor Statistics reported a May 2023 mean hourly wage of $19.44 for [wood sawing-machine occupations, 51-7041, in building material and supplies dealers](https://www.bls.gov/oes/2023/may/naics4_444100.htm), compared with $29.31 for [carpenters, 47-2031, nationally across industries](https://www.bls.gov/oes/2023/may/oes472031.htm). The populations and qualifications differ. These wage estimates justify asking about recruitment incentives. They do not measure a local job offer, a transition rate or the loaded costs in the deck ledger.
+
+In [The Building Center, Inc. v. Carter Lumber, Inc., 2016 NCBC 77](https://www.nccourts.gov/assets/documents/opinions/2016_NCBC_77.pdf?VersionId=ke4BpvJJCPgiDnundC5IgrPzAIMWSJPz), paragraphs 3–9 and 37–40, the plaintiff alleged that former employee Timothy Hurd and a competing supplier used confidential business information in connection with recruitment of sales personnel and solicitation of customers. On October 21, 2016, the court denied the Rule 12(b)(6) motion as to trade-secret misappropriation, tortious interference with contract and unfair or deceptive trade practices. It dismissed the prospective-economic-advantage interference claim without prejudice. The order decided pleading sufficiency. It establishes no liability, frequency of recruitment or finding about contractors hiring saw operators.
+
+Measure hours to supervised and independent qualification, retention, pay progression, transferability of skills, exception handling and stop-work decisions. Moving repeatable engineering upstream may broaden access to work. Proper training, judgment, safety and employee mobility remain essential.
+
+### What would change the evidence
+
+The patent records already catalogued as R6 and R7 describe ordering and fabrication, including dimensional and sheet processing. [Review’s mapping](https://github.com/GeorgePlattDemo/scan-to-build-review/blob/a6808c434e3b57e4678ac8ab7c36614c8bc7e807/docs/ISSUED_CLAIMS_TO_APPLIED_ARCHITECTURE.md) separates issued language from engineering interpretation. [Program’s current comparison](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/fac8e69d7781d86fa3d1e84b4f9b8438d1952ef2/EVIDENCE.md#L103-L115) distinguishes the $8.62 and $9.13 SPF examples from the $9.16 separately selected spot reference. Do not combine those baselines with Store One service-inclusive prices or infer production performance from virtual results.
+
+[User-1’s reconciliation](https://github.com/GeorgePlattDemo/user-1/blob/be9339d03563a09b2feb6ca5eef36523e06c106c/D1.2.md) explains why the same alcove produced $376.27 in the archived Store Zero pool and $411.92 in Store One SELECT-1. Eight mixed-length parents became ten 120-inch parents. Material, hardware and modeled machine time changed. Moving the upper shelf by one inch changed four spot positions while leaving each pool’s total unchanged. A price alone cannot establish whether a geometric change survived.
+
+For environmental comparisons, hold the completed function and service life constant. Weigh purchased stock, incorporated material, offcuts actually reused and disposal. Record processing energy, inbound freight, dispatch load, empty miles, returns and customer trips. Track repair life, replacement displaced and purchases induced by lower cost. Report impacts per year of equivalent service and total activity. For access, count people who could not start, needed paid help or abandoned the project. Record who was paid for each step. A local shop can add transport or waste as readily as it can reduce either. The records must decide.
+
+### Returning the findings
+
+Offer the participating yard, crew and customer a plain-language account of the comparison. Let each correct factual errors about their contribution. Keep disagreement visible and protect confidential terms. Ask each person which part, if any, they would use again. A faster quote that cost the customer an extra trip, or a profitable bundle that made the crew sort every board twice, belongs in the result.
+
 ## What the complete economic comparison must count
 
 *Declared model and sensitivity calculations — not observed profitability*
