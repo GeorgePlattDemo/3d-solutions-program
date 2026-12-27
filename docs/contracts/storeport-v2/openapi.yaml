@@ -1,0 +1,108 @@
+openapi: 3.1.0
+info:
+  title: StorePort v2
+  version: 2.0.0
+  description: |
+    Program-owned interface for selective disclosure, independent supplier response,
+    offer identity, explicit acceptance, idempotent reservation and receipt.
+    No physical execution authority. Historical v1 contracts remain valid for prior pins.
+servers:
+  - url: /v1
+paths:
+  /work-package:
+    post:
+      summary: Selective disclosure of a work package revision
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WorkPackageDisclosure'
+      responses:
+        '200':
+          description: Supplier response or attributable refusal
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SupplierResponse'
+  /offer:
+    post:
+      summary: Explicit acceptance of an identified offer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/OfferAcceptance'
+      responses:
+        '200':
+          description: Reservation receipt or conflict
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Receipt'
+components:
+  schemas:
+    WorkPackageDisclosure:
+      type: object
+      required: [packageId, revision, disclosed]
+      properties:
+        packageId:
+          type: string
+        revision:
+          type: string
+        disclosed:
+          type: object
+        unresolved:
+          type: array
+          items:
+            type: string
+    SupplierResponse:
+      type: object
+      required: [nodeId, status, physicalRelease]
+      properties:
+        nodeId:
+          type: string
+        status:
+          enum: [SUPPORTABLE, REFUSED, UNRESOLVED, UNAVAILABLE]
+        supportedScope:
+          type: array
+          items:
+            type: string
+        refusals:
+          type: array
+          items:
+            type: object
+        priceBasis:
+          type: string
+        physicalRelease:
+          type: boolean
+          const: false
+    OfferAcceptance:
+      type: object
+      required: [offerId, nodeId, revision, consent]
+      properties:
+        offerId:
+          type: string
+        nodeId:
+          type: string
+        revision:
+          type: string
+        consent:
+          type: boolean
+          const: true
+    Receipt:
+      type: object
+      required: [receiptId, offerId, nodeId, reserved]
+      properties:
+        receiptId:
+          type: string
+        offerId:
+          type: string
+        nodeId:
+          type: string
+        reserved:
+          type: boolean
+        physicalRelease:
+          type: boolean
+          const: false
