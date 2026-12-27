@@ -1,5 +1,13 @@
 # Engineering compass and ecosystem map
 
+## Current architecture
+
+The [three stages](../README.md#ecosystem-map) preserve the frozen System and Store Zero demonstration. [User-1](https://github.com/GeorgePlattDemo/user-1) owns one home record. Store One is the modeled independent yard. [Store Two](https://github.com/GeorgePlattDemo/Store-2) is the planned network destination, with no implemented supplier service.
+
+Each supplier has its own address and identity. The common versioned StorePort contract carries the approved job and revision, never the home export. Each supplier evaluates its own stock, registered operations, capacity and commercial terms. A budget alone cannot be accepted. Selection binds the supplier, definition, offer, price, terms and expiry. A retry retrieves the same receipt. Physical release remains blocked. Reuse the same conformance tests before adding a provider. No network participant sets another participant’s prices.
+
+## Historical evidence and open questions at the time
+
 23 December 2026. This is a Program research document. It does not change a definition, a price, a Store pin, or a public README. Code elsewhere can be replaced. The relationships below are what a later implementation has to keep.
 
 The earlier review, written before the capability and disclosure increments, is preserved unchanged as [ENGINEERING-COMPASS-2026-12-23.md](specimens/ENGINEERING-COMPASS-2026-12-23.md). Where that specimen and this page disagree, this page is the later status and the specimen is the earlier one. Neither is a specification.
