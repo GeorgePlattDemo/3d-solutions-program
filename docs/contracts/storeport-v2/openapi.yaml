@@ -1,17 +1,21 @@
 openapi: 3.1.0
 info:
   title: StorePort v2
-  version: 2.0.0
+  version: 2.0.1
   description: |
-    Program-owned interface for selective disclosure, independent supplier response,
-    offer identity, explicit acceptance, idempotent reservation and receipt.
-    No physical execution authority. Historical v1 contracts remain valid for prior pins.
+    Program-owned interface matching the working Store One routes.
+    Selective disclosure, independent supplier response, offer identity,
+    explicit acceptance, idempotent reservation and receipt.
+    No physical execution authority. Historical v1 contracts remain valid.
 servers:
   - url: /v1
 paths:
-  /work-package:
+  /store-answer:
     post:
-      summary: Selective disclosure of a work package revision
+      summary: Selective disclosure of a work-package revision to an independent supplier
+      description: |
+        Returns an attributable answer or refusal. Does not create a reservation.
+        physicalRelease is always false.
       requestBody:
         required: true
         content:
@@ -20,14 +24,21 @@ paths:
               $ref: '#/components/schemas/WorkPackageDisclosure'
       responses:
         '200':
-          description: Supplier response or attributable refusal
+          description: Supplier answer or attributable refusal
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/SupplierResponse'
-  /offer:
+                $ref: '#/components/schemas/SupplierAnswer'
+        '400':
+          description: Malformed request
+        '413':
+          description: Request too large
+  /store-accept:
     post:
       summary: Explicit acceptance of an identified offer
+      description: |
+        Creates at most one reservation for the identified offer.
+        Idempotent on the same offer identity. Returns a receipt or a conflict.
       requestBody:
         required: true
         content:
@@ -36,16 +47,28 @@ paths:
               $ref: '#/components/schemas/OfferAcceptance'
       responses:
         '200':
-          description: Reservation receipt or conflict
+          description: Reservation receipt or already-reserved confirmation
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/Receipt'
+        '409':
+          description: Offer changed, expired, withdrawn or already decided differently
+  /store-node:
+    get:
+      summary: Node identity and release
+      responses:
+        '200':
+          description: Node status
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NodeStatus'
 components:
   schemas:
     WorkPackageDisclosure:
       type: object
-      required: [packageId, revision, disclosed]
+      required: [packageId, revision]
       properties:
         packageId:
           type: string
@@ -53,11 +76,13 @@ components:
           type: string
         disclosed:
           type: object
+          description: Selectively disclosed facts only
         unresolved:
           type: array
           items:
             type: string
-    SupplierResponse:
+          description: Facts that remain unresolved and must not be treated as complete
+    SupplierAnswer:
       type: object
       required: [nodeId, status, physicalRelease]
       properties:
@@ -65,6 +90,8 @@ components:
           type: string
         status:
           enum: [SUPPORTABLE, REFUSED, UNRESOLVED, UNAVAILABLE]
+        revisionId:
+          type: string
         supportedScope:
           type: array
           items:
@@ -73,8 +100,19 @@ components:
           type: array
           items:
             type: object
+            properties:
+              code:
+                type: string
+              reason:
+                type: string
         priceBasis:
           type: string
+        totalCents:
+          type: integer
+          minimum: 0
+        expiresAt:
+          type: string
+          format: date-time
         physicalRelease:
           type: boolean
           const: false
@@ -91,9 +129,12 @@ components:
         consent:
           type: boolean
           const: true
+        token:
+          type: string
+          description: Preview token binding the exact disclosure revision
     Receipt:
       type: object
-      required: [receiptId, offerId, nodeId, reserved]
+      required: [receiptId, offerId, nodeId, reserved, physicalRelease]
       properties:
         receiptId:
           type: string
@@ -103,6 +144,20 @@ components:
           type: string
         reserved:
           type: boolean
+        physicalRelease:
+          type: boolean
+          const: false
+        recovered:
+          type: boolean
+          description: True when this receipt is the result of a recovery lookup rather than a new reservation
+    NodeStatus:
+      type: object
+      required: [nodeId, release, physicalRelease]
+      properties:
+        nodeId:
+          type: string
+        release:
+          type: string
         physicalRelease:
           type: boolean
           const: false
