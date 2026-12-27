@@ -88,6 +88,8 @@ Where a platform's convenience and a person's control pull apart, this Program d
 
 The person controls the requirement. A supplier controls its offer. A machine operates within qualified limits. None silently substitutes its decision for another's.
 
+Automation doesn't inherit authority from competence. It earns permission to proceed through verification.
+
 Unknown stays unknown. A missing fact is not filled with a silent default. Explicitly declared, customer-approved, or machine-qualified defaults remain available.
 
 Unsupported work gets an attributable refusal, not a favorable guess.
@@ -140,7 +142,7 @@ Understand: patents [US 9,720,401 B2](https://github.com/GeorgePlattDemo/store-z
 
 **The proposition.** The yard declares its stock, capabilities and charges, answers a customer's definition, and sells both the wood and the work that makes it useful. This is distributed manufacturing at the scale of an existing yard, not a plan to outproduce a furniture factory.
 
-**Built so far.** [Store One](https://github.com/GeorgePlattDemo/store-one) is an early independent-yard implementation, tested with modeled data. No real yard is connected.
+**Built so far.** [Store One](https://github.com/GeorgePlattDemo/store-one) is an independent-yard implementation, tested with modeled data. In current repository rehearsals, the same disclosed job reaches independently configured yards, each with its own answer or refusal. The owner can select an offer, creating one simulated reservation and an attributable receipt. No real yard is connected.
 
 **Try and examine.**  
 Understand: [the yard's journey](https://github.com/GeorgePlattDemo/store-one/blob/main/NARRATIVE.md).  
@@ -162,13 +164,15 @@ An assistant may point out a missing measurement or explain a refusal. It must n
 
 ## Ecosystem map
 
-Program is the research home: economic thesis, evidence summary, research questions, development direction and public-benefit framing. Implementation repositories are the doing homes.
+Program is the research home: economic thesis, evidence summary, research questions, development direction and public-benefit framing. Implementation repositories are the doing homes. Program holds the [common definitions](docs/DEFINITIONS.md) and [StorePort interface](docs/contracts/storeport-v2/README.md); the implementations demonstrate conformance through [shared verification](tools/storeport.py).
+
+The governing requirements and independently verified reference cases are intended to outlast any particular software implementation. As AI-assisted development improves, code can be simplified or replaced without losing the customer's confirmed definition, supplier authority, or established verification criteria. Recent [Kyoto University research](https://arxiv.org/abs/2612.30539) illustrates the potential of this approach through independently validated numerical equivalence. Scan-to-Build extends the question across software, commercial decisions, manufacturing and physical inspection.
 
 | Stage | Applications | What the stage demonstrates |
 | --- | --- | --- |
 | Zero · frozen | [System](https://github.com/GeorgePlattDemo/new-system) and [Store Zero](https://github.com/GeorgePlattDemo/store-zero) | The patented mechanism and deterministic mathematics in the [historical demonstration](https://system-candidate-production.up.railway.app/). |
 | One · modeled | [User-1](https://github.com/GeorgePlattDemo/user-1) and [Store One](https://github.com/GeorgePlattDemo/store-one) | A homeowner discloses one job. An independent yard answers from its own inventory, capabilities, prices and services. |
-| Two · planned | User-1 and [Store Two](https://github.com/GeorgePlattDemo/Store-2) | A wider network of independent yards, mills, manufacturers, logistics providers and qualified trades. The repository is the development destination. Implementation has not begun. |
+| Two · planned | User-1 and [Store Two](https://github.com/GeorgePlattDemo/Store-2) | A wider network of independent yards, mills, manufacturers, logistics providers and qualified trades. Store Two inherits Program's common governance and verification requirements; its application is not yet built. |
 
 User-1 keeps the same homeowner record across One and Two. Its optional Helper can explain a refusal or suggest a question. Only the owner can approve a measurement, disclosure or offer. Scan ingestion, external utility and manufacturer records, professional services and model providers remain integration opportunities.
 
@@ -221,12 +225,12 @@ Every row connects to the same specimen: the fictional Home-1 record and the exi
 | B | Forestry and wood science | Can material characteristics and provenance inform localized fulfillment? | [Program](research/ECOSYSTEM-MAP-2026-12-23.md#material-chain) / [Store](https://github.com/GeorgePlattDemo/store-one/blob/main/09-inventory/wood/README.md) |
 | C | Lumberyard operations | Can existing yards profitably provide bounded processing? | [Store One](https://github.com/GeorgePlattDemo/store-one/blob/main/08-store-profile/README.md) |
 | D | Manufacturing engineering | Can confirmed definitions drive qualified, repeatable physical operations? | [Store Zero](https://github.com/GeorgePlattDemo/store-zero) / [Cell trial](SUPERVISED-LABORATORY-CELL-TRIAL.md) |
-| E | Computer science | Can independently governed applications exchange portable definitions and attributable answers? | [System](https://github.com/GeorgePlattDemo/new-system) / [User](https://github.com/GeorgePlattDemo/user-1) / [Store](https://github.com/GeorgePlattDemo/store-one/blob/main/20-runtime/docs/RUNTIME-CONTRACT.md) |
-| F | Applied AI | Can AI reduce coordination effort while preserving human authority? | [Helper](https://github.com/GeorgePlattDemo/user-1/blob/main/03-helper/README.md) / [Alcove research case](research/critical-fit-alcove-agent-evaluation.md) |
+| E | Computer science | Can independently governed applications exchange portable definitions and attributable answers? Can implementations be replaced without changing verified behavior? | [System](https://github.com/GeorgePlattDemo/new-system) / [User](https://github.com/GeorgePlattDemo/user-1) / [Store](https://github.com/GeorgePlattDemo/store-one/blob/main/20-runtime/docs/RUNTIME-CONTRACT.md) / [Shared verification](tools/storeport.py) |
+| F | Applied AI | Can AI reduce coordination effort while preserving human authority, with verification independent of the model? | [Helper](https://github.com/GeorgePlattDemo/user-1/blob/main/03-helper/README.md) / [Alcove research case](research/critical-fit-alcove-agent-evaluation.md) / [Verification governance](docs/contracts/GOVERNANCE.md) |
 | G | Workforce education | Which skills are removed, retained or newly required? | [Program](research/Charlotte-Report-and-Evidence.md) / [Workforce research](https://github.com/GeorgePlattDemo/store-one/blob/main/06-participation/README.md) |
 | H | Environmental science | Does local fulfillment reduce resource use after accounting for alternatives? | [Program](EVIDENCE.md#what-material-journeys-and-customer-value-research-show) / [Ecology research](research/ECOSYSTEM-MAP-2026-12-23.md#material-chain) |
 | I | Human factors and accessibility | Can people without specialist skills successfully complete projects? | [User demonstrations](https://system-candidate-production.up.railway.app/) · [Home-1](https://user-1-production-9485a3c4.up.railway.app/04-home/example.html) |
-| J | Data sovereignty and governance | Can owner-held information remain portable across applications and providers? | [Home as a Twin records](https://github.com/GeorgePlattDemo/user-1/blob/main/04-home/README.md) |
+| J | Data sovereignty and governance | Can owner-held information, consent and attributable receipts remain portable across applications and providers? | [Home as a Twin records](https://github.com/GeorgePlattDemo/user-1/blob/main/04-home/README.md) / [Common contract](docs/contracts/storeport-v2/README.md) |
 | K | Logistics and supply chains | Can earlier demand resolution change material movement and inventory utilization? | [Program](research/ECOSYSTEM-MAP-2026-12-23.md) / [Store](https://github.com/GeorgePlattDemo/store-one/blob/main/25-network/README.md) |
 | L | Business and economics | Does the complete service create new value rather than merely displace existing work? | [Program](EVIDENCE.md) / [Economic models](https://github.com/GeorgePlattDemo/store-one/blob/main/19-manufacturing-economics/README.md) |
 
