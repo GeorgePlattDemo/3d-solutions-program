@@ -1,163 +1,384 @@
 openapi: 3.1.0
 info:
   title: StorePort v2
-  version: 2.0.1
-  description: |
-    Program-owned interface matching the working Store One routes.
-    Selective disclosure, independent supplier response, offer identity,
-    explicit acceptance, idempotent reservation and receipt.
-    No physical execution authority. Historical v1 contracts remain valid.
+  version: 2.1.0
+  description: Owner-approved selective disclosure and modeled responses. Business refusals use HTTP 200. Exact repeats retrieve
+    a single receipt. Lookup only never reserves. No physical release.
 servers:
-  - url: /v1
+- {url: /v1}
 paths:
   /store-answer:
     post:
-      summary: Selective disclosure of a work-package revision to an independent supplier
-      description: |
-        Returns an attributable answer or refusal. Does not create a reservation.
-        physicalRelease is always false.
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/WorkPackageDisclosure'
+      operationId: store_answer
+      summary: Independent answers and optional reservable offers
       responses:
         '200':
-          description: Supplier answer or attributable refusal
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/SupplierAnswer'
-        '400':
-          description: Malformed request
-        '413':
-          description: Request too large
+          description: Independent answers and optional reservable offers
+          content: {application/json: {schema: {$ref: '#/components/schemas/NodeReply'}}}
+        '400': {description: Invalid request}
+        '413': {description: Body exceeds 262144 bytes}
+        '415': {description: JSON required}
+      requestBody:
+        required: true
+        content: {application/json: {schema: {$ref: '#/components/schemas/Disclosure'}}}
+      security:
+      - {actor: []}
+      - {}
   /store-accept:
     post:
-      summary: Explicit acceptance of an identified offer
-      description: |
-        Creates at most one reservation for the identified offer.
-        Idempotent on the same offer identity. Returns a receipt or a conflict.
+      operationId: store_accept
+      summary: One simulated receipt, replay or business refusal
+      responses:
+        '200':
+          description: One simulated receipt, replay or business refusal
+          content: {application/json: {schema: {$ref: '#/components/schemas/Decision'}}}
+        '400': {description: Invalid request}
+        '413': {description: Body exceeds 262144 bytes}
+        '415': {description: JSON required}
       requestBody:
         required: true
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/OfferAcceptance'
-      responses:
-        '200':
-          description: Reservation receipt or already-reserved confirmation
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Receipt'
-        '409':
-          description: Offer changed, expired, withdrawn or already decided differently
+        content: {application/json: {schema: {$ref: '#/components/schemas/Acceptance'}}}
+      security:
+      - {actor: []}
   /store-node:
     get:
-      summary: Node identity and release
+      operationId: store_node
+      summary: Supplier identity and capacity snapshot
       responses:
         '200':
-          description: Node status
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/NodeStatus'
+          description: Supplier identity and capacity snapshot
+          content: {application/json: {schema: {$ref: '#/components/schemas/Node'}}}
 components:
+  securitySchemes:
+    actor:
+      type: http
+      scheme: bearer
+      description: Yard-scoped fictional owner token. Required for offers and decisions.
   schemas:
-    WorkPackageDisclosure:
+    Geometry:
       type: object
-      required: [packageId, revision]
+      additionalProperties: false
+      required: [lengthIn, widthIn, thicknessIn, openingId]
       properties:
-        packageId:
-          type: string
-        revision:
-          type: string
-        disclosed:
+        lengthIn: {oneOf: [{type: number, exclusiveMinimum: 0}, {type: 'null'}]}
+        widthIn: {oneOf: [{type: number, exclusiveMinimum: 0}, {type: 'null'}]}
+        thicknessIn: {oneOf: [{type: number, exclusiveMinimum: 0}, {type: 'null'}]}
+        openingId: {oneOf: [{type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}, {type: 'null'}]}
+    Brace:
+      type: object
+      additionalProperties: false
+      required: [quantity, angle, plane, ends, datum, spotXIn]
+      properties:
+        quantity: {type: number, exclusiveMinimum: 0}
+        angle: {type: number, exclusiveMinimum: 0}
+        plane: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        ends: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        datum: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        spotXIn: {type: number, exclusiveMinimum: 0}
+    Profile:
+      type: object
+      additionalProperties: false
+      required: [mode, removalIn, pathLengthIn, totalDepthIn]
+      properties:
+        mode: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        removalIn: {type: number, exclusiveMinimum: 0}
+        pathLengthIn: {type: number, exclusiveMinimum: 0}
+        totalDepthIn: {type: number, exclusiveMinimum: 0}
+    Definition:
+      type: object
+      additionalProperties: false
+      required: [laborScope, exclusions, grade, machining, geometry, species, requestedSpecies, operations, providerId, services]
+      properties:
+        laborScope:
           type: object
-          description: Selectively disclosed facts only
-        unresolved:
+          additionalProperties: false
+          required: [included, requested]
+          properties:
+            included:
+              type: array
+              items: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+              minItems: 0
+              maxItems: 32
+            requested:
+              type: array
+              items: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+              minItems: 0
+              maxItems: 32
+        exclusions:
           type: array
-          items:
-            type: string
-          description: Facts that remain unresolved and must not be treated as complete
-    SupplierAnswer:
+          items: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+          minItems: 0
+          maxItems: 32
+        grade: {oneOf: [{type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}, {type: 'null'}]}
+        machining:
+          oneOf:
+          - {$ref: '#/components/schemas/Brace'}
+          - {$ref: '#/components/schemas/Profile'}
+          - {type: 'null'}
+        geometry: {$ref: '#/components/schemas/Geometry'}
+        species: {oneOf: [{type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}, {type: 'null'}]}
+        requestedSpecies: {oneOf: [{type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}, {type: 'null'}]}
+        operations:
+          type: array
+          items: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+          minItems: 0
+          maxItems: 32
+        providerId: {oneOf: [{type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}, {type: 'null'}]}
+        services:
+          type: array
+          items: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+          minItems: 0
+          maxItems: 32
+    Package:
       type: object
-      required: [nodeId, status, physicalRelease]
+      additionalProperties: false
+      required: [schema, revisionId, packageId, kind, definition]
       properties:
-        nodeId:
+        schema: {const: work-package-v2}
+        revisionId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        packageId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        kind:
           type: string
-        status:
-          enum: [SUPPORTABLE, REFUSED, UNRESOLVED, UNAVAILABLE]
-        revisionId:
-          type: string
-        supportedScope:
-          type: array
-          items:
-            type: string
-        refusals:
-          type: array
-          items:
-            type: object
-            properties:
-              code:
-                type: string
-              reason:
-                type: string
-        priceBasis:
-          type: string
-        totalCents:
-          type: integer
-          minimum: 0
-        expiresAt:
-          type: string
-          format: date-time
-        physicalRelease:
-          type: boolean
-          const: false
-    OfferAcceptance:
+          enum: [wood-brace, wood-alcove, outdoor, window, door, service-referral]
+        definition: {$ref: '#/components/schemas/Definition'}
+      allOf:
+      - if: {properties: {kind: {type: string, enum: [wood-brace]}}}
+        then: {properties: {definition: {properties: {machining: {$ref: '#/components/schemas/Brace'}}}}}
+      - if: {properties: {kind: {type: string, enum: [wood-alcove]}}}
+        then: {properties: {definition: {properties: {machining: {$ref: '#/components/schemas/Profile'}}}}}
+      - if: {properties: {kind: {type: string, enum: [outdoor, window, door, service-referral]}}}
+        then: {properties: {definition: {properties: {machining: {type: 'null'}}}}}
+    Disclosure:
       type: object
-      required: [offerId, nodeId, revision, consent]
+      additionalProperties: false
+      required: [schema, packages]
       properties:
-        offerId:
-          type: string
-        nodeId:
-          type: string
-        revision:
-          type: string
-        consent:
-          type: boolean
-          const: true
-        token:
-          type: string
-          description: Preview token binding the exact disclosure revision
+        schema: {const: authorized-work-v2}
+        packages: {type: array, items: {$ref: '#/components/schemas/Package'}, minItems: 1, maxItems: 32}
+      example:
+        schema: authorized-work-v2
+        packages:
+        - schema: work-package-v2
+          revisionId: r1
+          packageId: home-1:0
+          kind: wood-brace
+          definition:
+            laborScope: {included: [crosscut, miter], requested: [spot]}
+            exclusions: [assembly, finish]
+            grade: construction
+            machining:
+              quantity: 2
+              angle: 30
+              plane: miter-face
+              ends: parallel
+              datum: long-long-outer-edge
+              spotXIn: 8
+            geometry: {lengthIn: 16, widthIn: 3.5, thicknessIn: 1.5, openingId: null}
+            species: spf
+            requestedSpecies: spf
+            operations: [MITER_LIMITED, SPOT_ON_LOCATION]
+            providerId: null
+            services: []
+    Line:
+      type: object
+      additionalProperties: false
+      required: [sku, qty, unitPriceUsd, lineTotalUsd]
+      properties:
+        sku: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        qty: {type: number, exclusiveMinimum: 0}
+        unitPriceUsd: {type: number, minimum: 0}
+        lineTotalUsd: {type: number, minimum: 0}
+        modeledWorkMinutes: {type: number, minimum: 0}
+    Priced:
+      type: object
+      additionalProperties: false
+      required: [contractVersion, jobId, revisionId, catalogHash, stockHash, envelopeHash, evaluatedAt, priceBasis, notes,
+        status, lines, totalUsd]
+      properties:
+        contractVersion: {const: store-answer-v1}
+        jobId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        revisionId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        catalogHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        stockHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        envelopeHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        evaluatedAt: {type: string, format: date-time}
+        priceBasis: {const: MODELED}
+        notes:
+          type: array
+          items: {type: string, minLength: 1, maxLength: 512}
+          minItems: 0
+          maxItems: 32
+        status: {const: SUPPORTABLE}
+        lines: {type: array, items: {$ref: '#/components/schemas/Line'}, minItems: 1, maxItems: 32}
+        totalUsd: {type: number, minimum: 0}
+    Refusal:
+      type: object
+      additionalProperties: false
+      required: [contractVersion, jobId, revisionId, catalogHash, stockHash, envelopeHash, evaluatedAt, priceBasis, notes,
+        status, refuseCode, refuseMessage]
+      properties:
+        contractVersion: {const: store-answer-v1}
+        jobId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        revisionId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        catalogHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        stockHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        envelopeHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        evaluatedAt: {type: string, format: date-time}
+        priceBasis: {const: MODELED}
+        notes:
+          type: array
+          items: {type: string, minLength: 1, maxLength: 512}
+          minItems: 0
+          maxItems: 32
+        status: {type: string, enum: [UNAVAILABLE, UNRESOLVED, REFUSED]}
+        refuseCode: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        refuseMessage: {type: string, minLength: 1, maxLength: 512}
+    Answer: {oneOf: [{$ref: '#/components/schemas/Priced'}, {$ref: '#/components/schemas/Refusal'}]}
+    YardTerms:
+      type: object
+      additionalProperties: false
+      required: [B01, E01, E07, B08]
+      properties:
+        B01: {type: string, enum: [priced, included, 'off']}
+        E01: {type: string, enum: [priced, included, 'off']}
+        E07: {type: string, enum: [priced, included, 'off']}
+        B08: {type: string, enum: [priced, included, 'off']}
+    ServiceTerms:
+      type: object
+      additionalProperties: false
+      required: [providerId, services]
+      properties:
+        providerId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        services:
+          type: array
+          items: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+          minItems: 1
+          maxItems: 32
+    Offer:
+      type: object
+      additionalProperties: false
+      required: [schema, id, nodeId, location, packageId, approvalRevision, totalCents, revisionId, expiresAt, publication,
+        method, terms, physicalRelease]
+      properties:
+        schema: {const: store-offer-v2}
+        id: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        nodeId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        location: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        packageId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        approvalRevision: {type: string, pattern: '^[a-f0-9]{64}$'}
+        totalCents: {type: integer, minimum: 0, maximum: 9007199254740991}
+        revisionId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        expiresAt: {type: string, format: date-time}
+        publication: {type: integer, minimum: 1}
+        method: {type: string, enum: [pickup, service]}
+        terms: {oneOf: [{$ref: '#/components/schemas/YardTerms'}, {$ref: '#/components/schemas/ServiceTerms'}]}
+        physicalRelease: {const: false}
+      if: {properties: {method: {const: pickup}}}
+      then: {properties: {terms: {$ref: '#/components/schemas/YardTerms'}}}
+      else: {properties: {terms: {$ref: '#/components/schemas/ServiceTerms'}}}
+    NodeReply:
+      type: object
+      additionalProperties: false
+      required: [contractVersion, storePort, revisions, nodeId, offers, displayName, participationLevel, answers]
+      properties:
+        contractVersion: {const: store-node-reply-v1}
+        storePort: {const: StorePort-v2}
+        revisions:
+          type: array
+          items: {type: string, pattern: '^[a-f0-9]{64}$'}
+          minItems: 1
+          maxItems: 32
+        nodeId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        offers: {type: array, items: {$ref: '#/components/schemas/Offer'}, minItems: 0, maxItems: 32}
+        displayName: {type: string, minLength: 1, maxLength: 512}
+        participationLevel: {type: string, enum: [FULL_CELL, SERVICE_PROVIDER, 'OFF', QUOTE_ONLY, STOCK_AND_CUT]}
+        answers: {type: array, items: {$ref: '#/components/schemas/Answer'}, minItems: 1, maxItems: 32}
+    Acceptance:
+      type: object
+      additionalProperties: false
+      required: [schema, package, offer, consent, approvalRevision, previewExpiresAt]
+      properties:
+        schema: {const: store-accept-v2}
+        package: {$ref: '#/components/schemas/Package'}
+        offer: {$ref: '#/components/schemas/Offer'}
+        consent: {const: true}
+        approvalRevision: {type: string, pattern: '^[a-f0-9]{64}$'}
+        previewExpiresAt: {type: string, format: date-time}
+        previewTokenDigest: {type: string, pattern: '^[a-f0-9]{64}$'}
+        lookupOnly: {type: boolean}
     Receipt:
       type: object
-      required: [receiptId, offerId, nodeId, reserved, physicalRelease]
+      additionalProperties: false
+      required: [contractVersion, jobId, revisionId, catalogHash, stockHash, envelopeHash, evaluatedAt, priceBasis, notes,
+        status, lines, totalUsd, offer, receiptId, physicalRelease, approvalRevision, previewExpiresAt]
       properties:
-        receiptId:
-          type: string
-        offerId:
-          type: string
-        nodeId:
-          type: string
-        reserved:
-          type: boolean
-        physicalRelease:
-          type: boolean
-          const: false
-        recovered:
-          type: boolean
-          description: True when this receipt is the result of a recovery lookup rather than a new reservation
-    NodeStatus:
+        contractVersion: {const: store-answer-v1}
+        jobId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        revisionId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        catalogHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        stockHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        envelopeHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        evaluatedAt: {type: string, format: date-time}
+        priceBasis: {const: MODELED}
+        notes:
+          type: array
+          items: {type: string, minLength: 1, maxLength: 512}
+          minItems: 0
+          maxItems: 32
+        status: {const: SUPPORTABLE}
+        lines: {type: array, items: {$ref: '#/components/schemas/Line'}, minItems: 1, maxItems: 32}
+        totalUsd: {type: number, minimum: 0}
+        offer: {$ref: '#/components/schemas/Offer'}
+        receiptId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        physicalRelease: {const: false}
+        approvalRevision: {type: string, pattern: '^[a-f0-9]{64}$'}
+        previewExpiresAt: {type: string, format: date-time}
+        previewTokenDigest: {type: string, pattern: '^[a-f0-9]{64}$'}
+    DecisionRefusal:
       type: object
-      required: [nodeId, release, physicalRelease]
+      additionalProperties: false
+      required: [contractVersion, jobId, revisionId, catalogHash, stockHash, envelopeHash, evaluatedAt, priceBasis, notes,
+        status, refuseCode, refuseMessage]
       properties:
-        nodeId:
-          type: string
-        release:
-          type: string
-        physicalRelease:
-          type: boolean
-          const: false
+        contractVersion: {const: store-answer-v1}
+        jobId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        revisionId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        catalogHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        stockHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        envelopeHash: {type: string, pattern: '^sha256:[a-f0-9]{64}$'}
+        evaluatedAt: {type: string, format: date-time}
+        priceBasis: {const: MODELED}
+        notes:
+          type: array
+          items: {type: string, minLength: 1, maxLength: 512}
+          minItems: 0
+          maxItems: 32
+        status: {type: string, enum: [UNAVAILABLE, UNRESOLVED, REFUSED]}
+        refuseCode: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        refuseMessage: {type: string, minLength: 1, maxLength: 512}
+        approvalRevision: {type: string, pattern: '^[a-f0-9]{64}$'}
+        previewExpiresAt: {type: string, format: date-time}
+        previewTokenDigest: {type: string, pattern: '^[a-f0-9]{64}$'}
+    Decision: {oneOf: [{$ref: '#/components/schemas/Receipt'}, {$ref: '#/components/schemas/DecisionRefusal'}]}
+    Slot:
+      type: object
+      additionalProperties: false
+      required: [remaining, capacity]
+      properties:
+        remaining: {type: integer, minimum: 0, maximum: 9007199254740991}
+        capacity: {type: integer, minimum: 0, maximum: 9007199254740991}
+    Node:
+      type: object
+      additionalProperties: false
+      required: [nodeId, location, name, participationLevel, specialty, serviceCapacity, release, physicalRelease]
+      properties:
+        nodeId: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        location: {type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}
+        name: {type: string, minLength: 1, maxLength: 512}
+        participationLevel: {type: string, enum: [FULL_CELL, SERVICE_PROVIDER, 'OFF', QUOTE_ONLY, STOCK_AND_CUT]}
+        specialty: {oneOf: [{type: string, pattern: '^[A-Za-z0-9_:. -]{1,96}$'}, {type: 'null'}]}
+        serviceCapacity:
+          type: object
+          additionalProperties: {type: object, additionalProperties: {$ref: '#/components/schemas/Slot'}}
+        release: {type: string, pattern: '^local-[0-9a-f]{24}$'}
+        physicalRelease: {const: false}
