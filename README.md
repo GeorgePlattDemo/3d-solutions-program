@@ -16,7 +16,7 @@ The useful time to find out is while the board is still on the rack.
 
 ▶ [Try the current System demonstration](https://system-candidate-production.up.railway.app/) · [Research prospectus (PDF)](research/Scan-to-Build-Research-Prospectus-Seventh-Edition.pdf) · [UNC Charlotte study and evidence](research/Charlotte-Report-and-Evidence.md) · [Explore the engineering](EVIDENCE.md) · [Find your question](#find-your-question)
 
-Today this is a working digital demonstration with modeled prices and machine time. It carries a definition through to a virtual replay. No controller or physical machine has executed one, and uploading your own scan or sketch is not yet built. Controller-specific physical execution remains to be established. The [frozen architectural package](https://georgeplattdemo.github.io/scan-to-build-review/) remains available as historical reference; the current System application is the working foundational implementation.
+Today this is a working digital demonstration with modeled prices and machine time. It carries a definition through to a virtual replay. No controller or physical machine has executed one, and uploading your own scan or sketch is not yet built. Controller-specific physical execution remains to be established. The System application remains the working foundational reference, with its implementation held stable. The [frozen architectural package](https://georgeplattdemo.github.io/scan-to-build-review/) remains available as historical reference.
 
 ### Reading order
 
@@ -54,7 +54,7 @@ The question is not whether North Carolina can recreate its former furniture ind
 
 These are research questions, not promised outcomes. A local component might cost more than an existing product. A nearby yard might be out of reach without a car. Automation might change work without adding jobs. Repair might consume more than replacement. The Program proposes to measure those possibilities.
 
-A [UNC Charlotte student study](research/Charlotte-Report-and-Evidence.md) through Riipen, completed 15 December 2026, recommended one supported job, a willing independent yard with records of current demand, and a lead who agrees to coordinate the review. The outreach record follows the report. Physical trials would follow a separate decision.
+A [UNC Charlotte student study](research/Charlotte-Report-and-Evidence.md) through Riipen, completed 15 December 2026, recommended one supported job, a willing independent yard with records of current demand, and a lead who agrees to coordinate the review. The [outreach record](research/Charlotte-Report-and-Evidence.md#part-ii) follows the report. Physical trials would follow a separate decision.
 
 ## One need, followed all the way
 
@@ -67,7 +67,7 @@ A homeowner wants shelves in an awkward opening beside a fireplace. There is no 
 | Scan-to-Build | Measurements and choices become a confirmed definition. | Demonstrated |
 | An existing yard | A yard answers from its own stock, charges and limits. | Modeled answers |
 | Independent businesses | Several suppliers answer the same job. | Simulated yards |
-| Home as a Twin | Modeled virtual Home-1 record retains the definition and prior decisions for later reference. | Fictional Home-1 record |
+| Home as a Twin | What was measured and decided stays on record for the next project. | Fictional Home-1 record |
 | Persistent AI assistance | A later project starts from what is still valid. | Recorded test cases only |
 
 None of these activities has been validated through live physical production or commercial transactions. The architecture can be examined at wider scope while the first service is still being tested. The last two research questions may change the economics of later projects if owner-held information remains useful; they are not required to test the first yard service.
@@ -142,7 +142,9 @@ Understand: patents [US 9,720,401 B2](https://github.com/GeorgePlattDemo/store-z
 
 **The proposition.** The yard declares its stock, capabilities and charges, answers a customer's definition, and sells both the wood and the work that makes it useful. This is distributed manufacturing at the scale of an existing yard, not a plan to outproduce a furniture factory.
 
-**Built so far.** [Store One](https://github.com/GeorgePlattDemo/store-one) is an independent-yard implementation, tested with modeled data. In current repository rehearsals, the same disclosed job reaches independently configured yards, each with its own answer or refusal. The owner can select an offer, creating one simulated reservation and an attributable receipt. No real yard is connected.
+Scan-to-Build standardizes the question, not the yard. Each yard brings its own stock, equipment, skills and commercial judgment to the customer's confirmed definition. The research is whether reusable preparation can make that work accessible to more businesses and workers.
+
+**Built so far.** [Store One](https://github.com/GeorgePlattDemo/store-one) is an independent-yard implementation, tested with modeled data. In current repository rehearsals, the same disclosed job reaches independently configured simulated yards running the same software, each with its own answer or refusal. The owner can select an offer, creating one simulated reservation and an attributable receipt. No real yard is connected.
 
 **Try and examine.**  
 Understand: [the yard's journey](https://github.com/GeorgePlattDemo/store-one/blob/main/NARRATIVE.md).  
@@ -170,7 +172,7 @@ The governing requirements and independently verified reference cases are intend
 
 | Stage | Applications | What the stage demonstrates |
 | --- | --- | --- |
-| Zero · frozen | [System](https://github.com/GeorgePlattDemo/new-system) and [Store Zero](https://github.com/GeorgePlattDemo/store-zero) | The patented mechanism and deterministic mathematics in the [historical demonstration](https://system-candidate-production.up.railway.app/). |
+| Zero · frozen | [System](https://github.com/GeorgePlattDemo/new-system) and [Store Zero](https://github.com/GeorgePlattDemo/store-zero) | The patented mechanism and deterministic mathematics in the [working reference demonstration](https://system-candidate-production.up.railway.app/). |
 | One · modeled | [User-1](https://github.com/GeorgePlattDemo/user-1) and [Store One](https://github.com/GeorgePlattDemo/store-one) | A homeowner discloses one job. An independent yard answers from its own inventory, capabilities, prices and services. |
 | Two · planned | User-1 and [Store Two](https://github.com/GeorgePlattDemo/Store-2) | A wider network of independent yards, mills, manufacturers, logistics providers and qualified trades. Store Two inherits Program's common governance and verification requirements; its application is not yet built. |
 
