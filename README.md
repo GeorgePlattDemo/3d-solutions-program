@@ -79,7 +79,7 @@ None of these activities has been validated through live physical production or 
 
 Manufacturing became concentrated for good reasons. Engineering, CAD/CAM preparation, machine controls, specialist programming and equipment investment favored facilities with enough volume to spread their cost. Wood could travel to a distant factory and return as a finished product because the journey often paid.
 
-The cost of moving and processing information has changed. People describe and revise what they want on ordinary devices. Computing, communication, machine control and modular automation have become more accessible. AI-assisted software development is getting cheaper, and registered machine functions can absorb interpretation and preparation otherwise repeated on every small order. The equipment still needs engineering, qualification, maintenance and safe operation.
+The cost of moving and processing information has changed. People describe and revise what they want on ordinary devices. Computing, communication, machine control and modular automation have become more accessible. AI-assisted software development is getting cheaper, and registered machine functions can absorb interpretation and preparation otherwise repeated for each individually defined job. The equipment still needs engineering, qualification, maintenance and safe operation.
 
 The important cost reduction may not be the price of making a cut. It may be the cost of getting from a customer's idea to a cut worth making.
 
@@ -141,7 +141,7 @@ Understand: patents [US 9,720,401 B2](https://github.com/GeorgePlattDemo/store-z
 
 ## Put it to work in an existing yard
 
-**The problem.** A yard has material, handling equipment, customers and people who know the business. Turning one customer's idea into prepared parts takes preparation that a small order may not repay.
+**The problem.** A yard has material, handling equipment, customers and people who know the business. Turning one customer's idea into prepared parts takes preparation that the margin on that job may not repay.
 
 **The proposition.** The yard declares its stock, capabilities and charges, answers a customer's definition, and sells both the wood and the work that makes it useful. This is distributed manufacturing at the scale of an existing yard, not a plan to outproduce a furniture factory.
 
