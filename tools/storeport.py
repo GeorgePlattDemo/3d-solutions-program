@@ -1,5 +1,6 @@
 """Program-owned StorePort 2.1 reference checks. Only launch disposable local yards."""
 import copy
+from fractions import Fraction
 import hashlib
 import json
 import os
@@ -29,6 +30,57 @@ def verify(root=ROOT):
         require(hashlib.sha256((root / path).read_bytes()).hexdigest() == digest, path)
 
 
+def cents(value):
+    # Parse the transmitted decimal value without rounding a binary product.
+    amount = Fraction(str(value)) * 100
+    require(amount.denominator == 1 and 0 <= amount <= 2**53 - 1, 'invalid USD cents')
+    return int(amount)
+
+
+def reconcile(answer):
+    total = 0
+    for line in answer['lines']:
+        amount = cents(line['lineTotalUsd'])
+        require(Fraction(str(line['qty'])) * cents(line['unitPriceUsd']) == amount, 'line extension')
+        total += amount
+    require(total == cents(answer['totalUsd']), 'answer total')
+    return total
+
+
+def check_prices(name, value):
+    if name == 'NodeReply':
+        prices = {}
+        for answer in value['answers']:
+            if answer['status'] == 'SUPPORTABLE':
+                key = (answer['jobId'], answer['revisionId'])
+                require(key not in prices, 'ambiguous priced answer')
+                prices[key] = reconcile(answer)
+        for offer in value['offers']:
+            key = (offer['packageId'], offer['revisionId'])
+            require(prices.get(key) == offer['totalCents'], 'offer price')
+    elif name == 'Receipt':
+        require(reconcile(value) == value['offer']['totalCents'], 'receipt price')
+    elif name in ('Answer', 'Priced') and value['status'] == 'SUPPORTABLE':
+        reconcile(value)
+
+
+def price_checks(check):
+    pin = 'sha256:' + 'a' * 64
+    line = dict(sku='EXAMPLE', qty=1, unitPriceUsd=100, lineTotalUsd=100)
+    answer = dict(contractVersion='store-answer-v1', jobId='example', revisionId='r1',
+                  catalogHash=pin, stockHash=pin, envelopeHash=pin, priceBasis='MODELED',
+                  evaluatedAt='2026-12-27T12:00:00Z', notes=[], status='SUPPORTABLE',
+                  lines=[line], totalUsd=100)
+    check('Priced', answer)
+    for bad in [dict(answer, totalUsd=1), dict(answer, lines=[dict(line, qty=2)]),
+                dict(answer, lines=[dict(line, unitPriceUsd=99.999)])]:
+        try:
+            check('Priced', bad)
+        except ValueError:
+            continue
+        raise ValueError('inconsistent price passed')
+
+
 def contract():
     import yaml
     from jsonschema import Draft202012Validator, FormatChecker
@@ -40,6 +92,7 @@ def contract():
     def check(name, value):
         schema = {'components': spec['components'], '$ref': '#/components/schemas/' + name}
         Draft202012Validator(schema, format_checker=FormatChecker()).validate(value)
+        check_prices(name, value)
     return check, schemas['Disclosure']['example']
 
 
@@ -149,6 +202,7 @@ if __name__ == '__main__':
         check, example = contract()
         check('Disclosure', example)
         negative_checks(check, example)
+        price_checks(check)
         if '--store' in sys.argv:
             store = Path(sys.argv[sys.argv.index('--store')+1]).resolve()
             for name, price in [('YARD-A', 1431), ('YARD-B', 1381)]:
