@@ -9,7 +9,7 @@ Can earlier and better-defined demand make a small amount of manufacturing worth
 3D Solutions LLC · Greensboro, North Carolina
 
 Scan-to-Build starts with a scan, a sketch, or a person's idea.  
-What can a nearby lumberyard supply using its existing wood and a modest, registered automated machine? At what price, and what work should I do myself?
+What can a nearby yard supply with the wood, people and equipment it already has? Which additional operations would justify a machine? At what price, and what work should I do myself?
 
 The customer's confirmed definition drives registered operation planning and virtual execution. No redrawing the project. No separate CAD/CAM programming for each order.  
 The useful time to find out is while the board is still on the rack.
@@ -17,6 +17,8 @@ The useful time to find out is while the board is still on the rack.
 ▶ [Try the current System demonstration](https://system-candidate-production.up.railway.app/) · [Research prospectus (PDF)](research/Scan-to-Build-Research-Prospectus-Seventh-Edition.pdf) · [UNC Charlotte study and evidence](research/Charlotte-Report-and-Evidence.md) · [Explore the engineering](EVIDENCE.md) · [Find your question](#find-your-question)
 
 Today this is a working digital demonstration with modeled prices and machine time. It carries a definition through to a virtual replay. No controller or physical machine has executed one, and uploading your own scan or sketch is not yet built. Controller-specific physical execution remains to be established. The System application remains the working foundational reference, with its implementation held stable. The [frozen architectural package](https://georgeplattdemo.github.io/scan-to-build-review/) remains available as historical reference.
+
+A contractor buying a deck already pays someone to cut the lumber. [Which cuts would the contractor buy from the yard?](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/DECK-CASE.md) The [two-yard demonstration](https://github.com/GeorgePlattDemo/Store-2/tree/7c3d941ba8e67977fb9e2da4a571f01d150cb522) lets a reviewer follow one confirmed brace request to two separate answers. The deck is a different exercise. It asks when shifting selected work to the shop pays both parties.
 
 ### Reading order
 
@@ -27,7 +29,8 @@ Start with the map and the journey; follow the full research proposition or ente
 3. [Research Prospectus — Seventh Edition](research/Scan-to-Build-Research-Prospectus-Seventh-Edition.pdf) — the full research proposition (65 pages).
 4. [North Carolina Coordination Opportunity](research/Scan-to-Build-NC-Coordination-Opportunity.pdf) — the outreach record, proposed assessment and completed 2026 UNC Charlotte study (87 pages).
 5. [Master Document Index and Reading Guide](01-MASTER-DOCUMENT-INDEX.md) — the linked research, engineering and working software, in reading order and by discipline.
-6. [Definitions](docs/DEFINITIONS.md) — controlling common vocabulary and governance across all stages.
+6. [What would we build first?](D001-First-Build.pdf) — six pages from the workpiece to the [first-build engineering questions](https://github.com/GeorgePlattDemo/scan-to-build-review/blob/3002c08ed29cb5a2c35906905d114ba970c3e278/docs/D001-H/README.md).
+7. [Definitions](docs/DEFINITIONS.md) — controlling common vocabulary and governance across all stages.
 
 ## Why North Carolina?
 
@@ -54,7 +57,7 @@ The question is not whether North Carolina can recreate its former furniture ind
 
 These are research questions, not promised outcomes. A local component might cost more than an existing product. A nearby yard might be out of reach without a car. Automation might change work without adding jobs. Repair might consume more than replacement. The Program proposes to measure those possibilities.
 
-A [UNC Charlotte student study](research/Charlotte-Report-and-Evidence.md) through Riipen, completed 15 December 2026, recommended one supported job, a willing independent yard with records of current demand, and a lead who agrees to coordinate the review. The [outreach record](research/Charlotte-Report-and-Evidence.md#part-ii) follows the report. Physical trials would follow a separate decision.
+A [UNC Charlotte student study](research/Charlotte-Report-and-Evidence.md) through Riipen, completed 15 December 2026, recommended one supported job, a willing independent yard with records of current demand, and a lead who agrees to coordinate the review. The [outreach record](research/Charlotte-Report-and-Evidence.md#part-ii) follows the report. A supplier interviewed for the study reported about ten minutes of routine counter work on a deck order. That leaves the field work to account for. The [fulfillment evidence](EVIDENCE.md) separates the interview from the proposed comparison. Physical trials would follow a separate decision.
 
 ## One need, followed all the way
 
@@ -66,7 +69,7 @@ A homeowner wants shelves in an awkward opening beside a fireplace. There is no 
 |-------|----------------------------------|--------------------|
 | Scan-to-Build | Measurements and choices become a confirmed definition. | Demonstrated |
 | An existing yard | A yard answers from its own stock, charges and limits. | Modeled answers |
-| Independent businesses | Several suppliers answer the same job. | Simulated yards |
+| Independent businesses | Can another supplier prepare the same work? | A limited parent-board inquiry, with separate registration and refusal results. The complete alcove remains a different exercise. |
 | Home as a Twin | What was measured and decided stays on record for the next project. | Fictional Home-1 record |
 | Persistent AI assistance | A later project starts from what is still valid. | Recorded test cases only |
 
@@ -144,7 +147,9 @@ Understand: patents [US 9,720,401 B2](https://github.com/GeorgePlattDemo/store-z
 
 Scan-to-Build standardizes the question, not the yard. Each yard brings its own stock, equipment, skills and commercial judgment to the customer's confirmed definition. The research is whether reusable preparation can make that work accessible to more businesses and workers.
 
-**Built so far.** [Store One](https://github.com/GeorgePlattDemo/store-one) is an independent-yard implementation, tested with modeled data. In current repository rehearsals, the same disclosed job reaches independently configured simulated yards running the same software, each with its own answer or refusal. The owner can select an offer, creating one simulated reservation and an attributable receipt. No real yard is connected.
+**Built so far.** [User-1](https://github.com/GeorgePlattDemo/user-1) retains the project. [Store One](https://github.com/GeorgePlattDemo/store-one) and [Store Two](https://github.com/GeorgePlattDemo/Store-2/tree/7c3d941ba8e67977fb9e2da4a571f01d150cb522) run the same evaluation software with independent stock, prices, service terms and records. In the local comparison, the same 16-inch brace pair receives simulated pickup offers of $14.31 and $14.21. Store Two charges 40 cents more for the parent board and 50 cents less for services because it includes the extra tags. Accepting one offer reserves stock only there. These totals include services outside the frozen System example.
+
+A yard can begin with existing equipment. Before investing, count distinct requests lost to the same constraint with permission. Compare another shift, an outside supplier and a new capability. The [registration exercise](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/STB-CELL-OPT-IN.md) illustrates that decision for one bounded operation. No real yard is connected.
 
 **Try and examine.**  
 Understand: [the yard's journey](https://github.com/GeorgePlattDemo/store-one/blob/main/NARRATIVE.md).  
@@ -158,7 +163,7 @@ If one job can be defined once and answered by one yard, three larger questions 
 
 | Next step | The question | Built so far | Examine it |
 |-----------|--------------|--------------|------------|
-| Independent businesses | Can the same job reach several suppliers, each giving its own offer or refusal? | An owner's workspace, [User-1](https://github.com/GeorgePlattDemo/user-1), has rehearsed this with simulated yards. | [Rehearsal status](https://github.com/GeorgePlattDemo/user-1/tree/main/04-home) |
+| Independent businesses | Can the same job reach several suppliers, each giving its own offer or refusal? | Two locally operated fictional yards answer a selected package. | [Compare answers and replay one receipt](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/verify.mjs) |
 | Home as a Twin | Can each project leave the owner better prepared for the next? | A fictional home record. | [Hosted User-1 demonstration](https://user-1-production-9485a3c4.up.railway.app/) · [Frozen architectural reference](https://georgeplattdemo.github.io/scan-to-build-review/) · [Architecture](https://github.com/GeorgePlattDemo/scan-to-build-review/blob/main/docs/ARCHITECTURE.md) · [Owner's journey](https://github.com/GeorgePlattDemo/user-1/blob/main/NARRATIVE.md) |
 | Persistent AI assistance | Can an assistant coordinate what the owner knows without changing what they meant? | No live AI. Recorded answers test whether choices are preserved. | [STB Helper guidance](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/AI-ASSISTED-INTAKE.md) · [Alcove research case](research/critical-fit-alcove-agent-evaluation.md) · [Test kit](https://github.com/GeorgePlattDemo/3d-solutions-program/releases/tag/alcove-lab-v1) |
 
@@ -174,7 +179,7 @@ The governing requirements and independently verified reference cases are intend
 | --- | --- | --- |
 | Zero · frozen | [System](https://github.com/GeorgePlattDemo/new-system) and [Store Zero](https://github.com/GeorgePlattDemo/store-zero) | The patented mechanism and deterministic mathematics in the [working reference demonstration](https://system-candidate-production.up.railway.app/). |
 | One · modeled | [User-1](https://github.com/GeorgePlattDemo/user-1) and [Store One](https://github.com/GeorgePlattDemo/store-one) | A homeowner discloses one job. An independent yard answers from its own inventory, capabilities, prices and services. |
-| Two · planned | User-1 and [Store Two](https://github.com/GeorgePlattDemo/Store-2) | A wider network of independent yards, mills, manufacturers, logistics providers and qualified trades. Store Two inherits Program's common governance and verification requirements; its application is not yet built. |
+| Two · local demonstration | User-1 and [Store Two](https://github.com/GeorgePlattDemo/Store-2/tree/7c3d941ba8e67977fb9e2da4a571f01d150cb522) | A professional yard answers independently. An offline deck ledger compares contractor cost and yard contribution. A connected network of mills, trades and carriers remains proposed. |
 
 User-1 keeps the same homeowner record across One and Two. Its optional Helper can explain a refusal or suggest a question. Only the owner can approve a measurement, disclosure or offer. Scan ingestion, external utility and manufacturer records, professional services and model providers remain integration opportunities.
 
@@ -183,6 +188,8 @@ See the [Master Document Index](01-MASTER-DOCUMENT-INDEX.md) and [Ecosystem Map]
 ## What would count as success, or a reason to stop
 
 The experiment is not whether wood can be cut locally. It is whether better information and reusable machine preparation change the complete cost of supplying useful parts. That cost includes clarification, material, handling, programming, processing, inspection, rework, people, maintenance, investment, space and realistic utilization. Compare the same required result with a yard service, manual operation, local shop, supplier or standard product that might serve the customer better.
+
+In the [deck comparison](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/DECK-CASE.md), an assumed eleven recoverable field hours leave the contractor $182 ahead after a $313 fee. The yard gains $152 after the listed costs. With five hours recovered the contractor loses $88. A busy shop giving up $350 of contribution loses $198 at the same fee. Ask each party which assumption fails first, including whether a contractor’s own shop already does better.
 
 Success includes customer utility, safety, and net economic value: useful work supplied at a margin worth having, repeated across projects.
 
@@ -211,7 +218,7 @@ The [research prospectus (Seventh Edition · December 25, 2026)](research/Scan-t
 | Can I follow a shelf change, adapt a published plan or reproduce a result? | 28–32, 63–64 | [Test kit](https://github.com/GeorgePlattDemo/3d-solutions-program/releases/tag/alcove-lab-v1) |
 | How do the issued claims relate to earlier equipment and later manufacturing workflows? | 37–39, 59–62 | [Claim correspondence](https://github.com/GeorgePlattDemo/store-zero/blob/main/STORE-ZERO-MASTER.md#2-invention-and-issued-patents) |
 | What could the work mean for North Carolina suppliers, workers and educators? | 33, 40–46 | [Evidence](EVIDENCE.md) |
-| How would a yard compare preparation time, full cost and demand? | 48–53 | [Cell trial](SUPERVISED-LABORATORY-CELL-TRIAL.md) |
+| How would a yard compare preparation time, full cost and demand? | 48–53 | [One deck, two deliveries](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/DECK-CASE.md) · [Cell trial](SUPERVISED-LABORATORY-CELL-TRIAL.md) |
 | How would we test whether AI assistance preserves the customer's requirements? | 22, 28, 53 | [Research case](research/critical-fit-alcove-agent-evaluation.md) |
 | What could a partner contribute, and who would be responsible? | 54–57 | [Start a conversation](https://github.com/GeorgePlattDemo/3d-solutions-program/discussions/1) |
 
@@ -225,7 +232,7 @@ Every row connects to the same specimen: the fictional Home-1 record and the exi
 |----|------------|-------------------|-------------------------------|
 | A | Economic development | Can existing institutions coordinate a bounded local manufacturing trial? | [Program](https://github.com/GeorgePlattDemo/3d-solutions-program) / [Charlotte study](research/Charlotte-Report-and-Evidence.md) |
 | B | Forestry and wood science | Can material characteristics and provenance inform localized fulfillment? | [Program](research/ECOSYSTEM-MAP-2026-12-23.md#material-chain) / [Store](https://github.com/GeorgePlattDemo/store-one/blob/main/09-inventory/wood/README.md) |
-| C | Lumberyard operations | Can existing yards profitably provide bounded processing? | [Store One](https://github.com/GeorgePlattDemo/store-one/blob/main/08-store-profile/README.md) |
+| C | Lumberyard operations | Can existing yards profitably provide bounded processing? | [Store One](https://github.com/GeorgePlattDemo/store-one/blob/main/08-store-profile/README.md) / [Store Two](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/PROFESSIONAL-YARD.md) |
 | D | Manufacturing engineering | Can confirmed definitions drive qualified, repeatable physical operations? | [Store Zero](https://github.com/GeorgePlattDemo/store-zero) / [Cell trial](SUPERVISED-LABORATORY-CELL-TRIAL.md) |
 | E | Computer science | Can independently governed applications exchange portable definitions and attributable answers? Can implementations be replaced without changing verified behavior? | [System](https://github.com/GeorgePlattDemo/new-system) / [User](https://github.com/GeorgePlattDemo/user-1) / [Store](https://github.com/GeorgePlattDemo/store-one/blob/main/20-runtime/docs/RUNTIME-CONTRACT.md) / [Shared verification](tools/storeport.py) |
 | F | Applied AI | Can AI reduce coordination effort while preserving human authority, with verification independent of the model? | [Helper](https://github.com/GeorgePlattDemo/user-1/blob/main/03-helper/README.md) / [Alcove research case](research/critical-fit-alcove-agent-evaluation.md) / [Verification governance](docs/contracts/GOVERNANCE.md) |
@@ -233,8 +240,8 @@ Every row connects to the same specimen: the fictional Home-1 record and the exi
 | H | Environmental science | Does local fulfillment reduce resource use after accounting for alternatives? | [Program](EVIDENCE.md#what-material-journeys-and-customer-value-research-show) / [Ecology research](research/ECOSYSTEM-MAP-2026-12-23.md#material-chain) |
 | I | Human factors and accessibility | Can people without specialist skills successfully complete projects? | [User demonstrations](https://system-candidate-production.up.railway.app/) · [Home-1](https://user-1-production-9485a3c4.up.railway.app/04-home/example.html) |
 | J | Data sovereignty and governance | Can owner-held information, consent and attributable receipts remain portable across applications and providers? | [Home as a Twin records](https://github.com/GeorgePlattDemo/user-1/blob/main/04-home/README.md) / [Common contract](docs/contracts/storeport-v2/README.md) |
-| K | Logistics and supply chains | Can earlier demand resolution change material movement and inventory utilization? | [Program](research/ECOSYSTEM-MAP-2026-12-23.md) / [Store](https://github.com/GeorgePlattDemo/store-one/blob/main/25-network/README.md) |
-| L | Business and economics | Does the complete service create new value rather than merely displace existing work? | [Program](EVIDENCE.md) / [Economic models](https://github.com/GeorgePlattDemo/store-one/blob/main/19-manufacturing-economics/README.md) |
+| K | Logistics and supply chains | Can earlier demand resolution change material movement and inventory utilization? | [Program](research/ECOSYSTEM-MAP-2026-12-23.md) / [Store](https://github.com/GeorgePlattDemo/store-one/blob/main/25-network/README.md) / [Store Two](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/DECK-CASE.md) |
+| L | Business and economics | Does the complete service create new value rather than merely displace existing work? | [Program](EVIDENCE.md) / [Economic models](https://github.com/GeorgePlattDemo/store-one/blob/main/19-manufacturing-economics/README.md) / [Store Two](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/DECK-CASE.md) |
 
 Partners are invited to contribute to the investigation now, under appropriate agreements. Demonstrated results, open interfaces and the owner-held definition remain available for public or institutional use under those agreements; ownership of the customer's requirement and the supplier's decisions is not transferred. The patents (US 9,720,401 B2 and US 10,768,609 B2) are part of the evidence base; any further contribution or licensing is subject to separate agreement and the research outcomes.
 

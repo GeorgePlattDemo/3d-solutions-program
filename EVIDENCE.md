@@ -149,6 +149,8 @@ The source selections below follow a 27 December 2026 industry research compilat
 
 The companion [Store Two professional-yard package](https://github.com/GeorgePlattDemo/Store-2/pull/2) asks which work a contractor would pay an independent yard to prepare before delivery. Its [deck comparison](https://github.com/GeorgePlattDemo/Store-2/blob/54bfec8ab00df952d0b5fb45eb147cfe5dec9cf9/DECK-CASE.md) and [optional cell adoption pathway](https://github.com/GeorgePlattDemo/Store-2/blob/54bfec8ab00df952d0b5fb45eb147cfe5dec9cf9/STB-CELL-OPT-IN.md) give a modeled comparison and test protocol, not a commissioned implementation.
 
+The [local two-yard check](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/verify.mjs) follows the same disclosed 16-inch pair through two offers, an inventory edit, registration and withdrawal of a separate profile, and one reservation. [The checkout identities](https://github.com/GeorgePlattDemo/Store-2/blob/7c3d941ba8e67977fb9e2da4a571f01d150cb522/.github/workflows/yard.yml) define the reviewed implementations. The [engineering companion](D001-First-Build.pdf) links to the [frozen G record and H reach study](https://github.com/GeorgePlattDemo/scan-to-build-review/blob/3002c08ed29cb5a2c35906905d114ba970c3e278/docs/D001-H/README.md). Neither the commercial comparison nor the engineering projection measures actual production.
+
 ### How the evidence fits together
 
 Read across each row to see what a reviewer could settle. The patent column concerns the disclosed architecture. The final column identifies the work still open. The sources immediately below supply the supporting record.
