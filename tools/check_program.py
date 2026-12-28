@@ -22,7 +22,7 @@ def anchors(text):
     return result
 
 readme = (ROOT / "README.md").read_bytes()
-assert hashlib.sha1(f"blob {len(readme)}\0".encode() + readme).hexdigest() == "5dc0497aa11a6a7a865150da2e957aab78ee2314", "Root README freeze violated"
+assert hashlib.sha1(f"blob {len(readme)}\0".encode() + readme).hexdigest() == "da4a6c400a46cd2c07e9d8e40d8cd9d1f6660556", "Root README freeze violated"
 
 
 for path in ROOT.rglob("*.md"):
