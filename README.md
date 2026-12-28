@@ -29,7 +29,7 @@ Start with the map and the journey; follow the full research proposition or ente
 3. [Research Prospectus — Seventh Edition](research/Scan-to-Build-Research-Prospectus-Seventh-Edition.pdf) — the full research proposition (65 pages).
 4. [North Carolina Coordination Opportunity](research/Scan-to-Build-NC-Coordination-Opportunity.pdf) — the outreach record, proposed assessment and completed 2026 UNC Charlotte study (87 pages).
 5. [Master Document Index and Reading Guide](01-MASTER-DOCUMENT-INDEX.md) — the linked research, engineering and working software, in reading order and by discipline.
-6. [What would we build first?](D001-First-Build.pdf) — six pages from the workpiece to the [first-build engineering questions](https://github.com/GeorgePlattDemo/scan-to-build-review/blob/3002c08ed29cb5a2c35906905d114ba970c3e278/docs/D001-H/README.md).
+6. [What would we build first?](D001-First-Build.pdf) — eight pages from the workpiece to the [first-build engineering questions](https://github.com/GeorgePlattDemo/scan-to-build-review/blob/main/docs/D001-H/README.md).
 7. [Definitions](docs/DEFINITIONS.md) — controlling common vocabulary and governance across all stages.
 
 ## Why North Carolina?
