@@ -9,6 +9,8 @@ Can earlier and better-defined demand make a small amount of manufacturing worth
 
 Scan-to-Build lets a customer define a part and ask a yard what it can supply, what it will cost and what work the customer should do themselves. Change a dimension and the yard evaluates the revised job. For supported work, the same definition drives the sequence of operations without anyone redrawing the parts or programming each order.
 
+The bargain is simple: a relatively modest automated machine, with a limited and registered set of capabilities, located where the lumber already is. Through a public-facing application, homeowners and contractors can define what they need, obtain a price and have supported parts prepared locally. The intelligence is shared; the materials, manufacturing and economic opportunity remain local.
+
 The useful time to find out is while the board is still on the rack.
 
 [Try Scan-to-Build](https://system-candidate-production.up.railway.app/) · [Reading order](#reading-order) · [Charlotte study](#what-the-charlotte-study-revealed) · [Reference specimen](#reference-specimen) · [Participation map](#participation-map)
