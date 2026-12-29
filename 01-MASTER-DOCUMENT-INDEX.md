@@ -97,7 +97,7 @@ Use the PDF's linked contents and bookmarks, or direct page references in outrea
 | 3.07 | [Independent Store Node specification — authoritative source][store-node] | Independent suppliers should evaluate the same definition according to their own inventory, capabilities, prices and service limits, without acquiring control of its meaning. |
 | 3.08 | [Commercial sequence template][commercial-sequence] | A supplier answer is distinct from an accepted order, payment, allocation, completion and physical release; each state needs its own authority and evidence. |
 | 3.09 | [Store One governance and source register][store-governance] · [User-1 governance][user-governance] | Pinned shared requirements and explicitly scoped ownership keep separate applications aligned without allowing one repository to silently redefine another. |
-| 3.10 | [Program][program] · [System][system] · [Store Zero][store-zero] · [User-1][user] · [Store One][store-one] | Program is the research home; System owns project meaning and handoff; Zero supplies the foundational manufacturing proof; One extends the owner-side and supplier-side implementation. Each remains an independent development home. |
+| 3.10 | [Program][program] · [System][system] · [Store Zero][store-zero] · [User-1][user] · [Store One][store-one] · [Store Two](https://github.com/GeorgePlattDemo/Store-2) | Program is the research home; System owns project meaning and handoff; Zero supplies the foundational manufacturing proof; One extends the owner-side and supplier-side implementation; Two examines the professional yard and wider fulfillment network. Each remains an independent development home. |
 
 ## 4. Follow the digital manufacturing proof
 
@@ -154,6 +154,7 @@ Use the PDF's linked contents and bookmarks, or direct page references in outrea
 | 7.07 | [Wood route — December 24][wood-route] · [Private wood HTTP service][wood-http] | The yard's profile selects its wood-service edition; a requester cannot turn the edition on through the wood request header, and unsupported material or capabilities produce refusals. |
 | 7.08 | [Specialty manufacturer sandbox][specialty] | A modeled ProVia-language window service illustrates a manufacturer and local installer handoff without claiming an OEM API connection, actual provider acceptance or commercial pricing. |
 | 7.09 | [Public transaction views][public-views] · [Illustrative WorkPackets][workpackets] | The proposal makes the information, authorization, refusal and handoff visible to participants without presenting a simulated purchase or fulfillment event as real. |
+| 7.10 | [Store Two — network integration reference](https://github.com/GeorgePlattDemo/Store-2/blob/main/NETWORK.md) | Existing ERP, manufacturer, measurement, logistics and agent interfaces are candidate connections; the working local two-yard exchange is distinct from the proposed wider fulfillment network. |
 
 ## 8. Integrate intelligence without transferring authority
 
@@ -165,6 +166,8 @@ Use the PDF's linked contents and bookmarks, or direct page references in outrea
 | 8.04 | [Industry workflow conventions][industry-workflow] | Existing software and professional practices indicate where assistance may reduce repeated coordination without acquiring authority over a design, regulated trade or physical operation. |
 | 8.05 | [User-1 skills library][skills] | Focused trade-reference pages allow the helper to understand ordinary project questions without treating guidance as measured fact, structural judgment or authorization. |
 | 8.06 | [Home sovereignty][sovereignty] · [Runtime verification][home-verification] | The assistance path must be testable independently of the model: owner consent, private data, conflicts and refusal behavior remain governed when assistance is off or changed. |
+| 8.07 | [User-1 advisory adapter](https://github.com/GeorgePlattDemo/user-1/blob/main/04-home/advisory-adapter.mjs) · [Verification](https://github.com/GeorgePlattDemo/user-1/blob/main/05-verification/advisory-adapter.test.mjs) | A tested provider-neutral boundary requires consent and scoped evidence; external AI remains disabled. |
+| 8.08 | [Store Two — proposed store agent doctrine](https://github.com/GeorgePlattDemo/Store-2/blob/main/STORE-AGENT-DOCTRINE.md) | A yard-side agent may eventually investigate permitted options and explain refusals; the deterministic evaluator, owner and independent supplier retain their distinct authority. No store agent runs yet. |
 
 ## 9. Connect education, workforce and research
 
