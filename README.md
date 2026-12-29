@@ -45,7 +45,7 @@ North Carolina is already investing in the connections this research needs. The 
 | How much work stays here?            | Trace one board and the equipment used to process it.           | Origin, local wages, purchases, training and service work    |
 | Which skills stay local?             | Follow the job from setup through inspection and service.       | Paid tasks, training time, supervision and advancement       |
 
-### What the Charlotte study changed
+### What the Charlotte study revealed
 
 [Localized Wood Value Creation: A North Carolina Stakeholder & Workforce Study](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/e221f97fc3be8909ec80f5891b067efa98b58421/research/Charlotte-Report-and-Evidence.md#part-i)\
 UNC Charlotte / Riipen · Completed December 15, 2026 · [Outreach and supporting evidence](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/e221f97fc3be8909ec80f5891b067efa98b58421/research/Charlotte-Report-and-Evidence.md#part-ii) · [Final recommendation](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/e221f97fc3be8909ec80f5891b067efa98b58421/research/Charlotte-Report-and-Evidence.md#final-recommendation)
