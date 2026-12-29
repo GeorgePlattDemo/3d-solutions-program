@@ -243,8 +243,8 @@ Information before atoms.
 
 [program]: https://github.com/GeorgePlattDemo/3d-solutions-program
 [program-rules]: https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/AGENTS.md
-[review-map]: https://github.com/GeorgePlattDemo/scan-to-build-review/blob/main/scan_to_build_review_map.pdf
-[review-journey]: https://github.com/GeorgePlattDemo/scan-to-build-review/blob/main/FROM_IDEA_TO_INSTALLED_OBJECT.pdf
+[review-map]: docs/scan_to_build_review_map.pdf
+[review-journey]: docs/FROM_IDEA_TO_INSTALLED_OBJECT.pdf
 [prospectus-seven]: research/Scan-to-Build-Research-Prospectus-Seventh-Edition.pdf
 [outreach]: research/Scan-to-Build-NC-Coordination-Opportunity.pdf
 [program-definitions]: docs/DEFINITIONS.md
