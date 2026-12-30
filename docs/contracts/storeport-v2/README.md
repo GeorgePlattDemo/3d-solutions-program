@@ -20,7 +20,7 @@ Program-owned specification for the interface between User-1 and independently c
 
 ## Conformance
 
-The same conformance cases must pass against independently configured Store One instances. A future Store Two participates by implementing this specification; User-1 is not rewritten.
+The same conformance cases must pass against independently configured Store nodes. Store One and [Store Two's working local two-yard exchange](https://github.com/GeorgePlattDemo/Store-2/blob/main/verify.mjs) demonstrate that one customer-defined work package can be evaluated independently against each Store's own stock, registered capabilities, prices and operating rules. The definition does not change to accommodate the supplier. Two yards demonstrate the interface, not a limit: additional Stores can participate through the same specification without rewriting User-1.
 
 Local business data, inventory, capabilities, prices and supplier decisions remain in the Store repository.
 
