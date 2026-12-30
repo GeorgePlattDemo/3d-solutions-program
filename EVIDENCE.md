@@ -24,6 +24,8 @@ These reports establish a changing regional wood economy and consequential losse
 
 *Published research — different products and boundaries, relevant economic mechanisms*
 
+For a dated companion on emerging engineering and AI tools, digitally reachable suppliers, and North Carolina's institutional capacity, see [The 2026 Convergence Landscape](research/2026-convergence-landscape.md).
+
 Industrial concentration has an economic basis. Zhang and Lan’s study of cross-laminated timber (CLT) production in the Southern United States modeled an increase in annual plant capacity from **30,000 to 150,000 m³**. Modeled capital increased **203%**, while labor cost per cubic meter fell **$148.0 to $37.8** and median minimum selling price fell **$571 to $376/m³**. Transportation accounted for **1%–8%** of modeled minimum selling price, and the largest plant was not invariably the lowest-cost *delivered* option. Those are CLT plant findings, **not** cost estimates for a lumberyard, two braces or the proposed dimensional machine. [7]
 
 Srai and colleagues’ 2016 **Distributed manufacturing: scope, challenges and opportunities** examines how digitally connected production, local resources, infrastructure, customization, inventory and logistics can alter where manufacturing takes place. Its analysis does not say that smaller or nearer production always costs less. Local customization may carry a higher unit manufacturing cost even where it improves flexibility or reduces other burdens. [8]
