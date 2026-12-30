@@ -134,6 +134,8 @@ The customer confirms the requirement. The yard controls its offer. An assistant
 
 Scan-to-Build standardizes the question, not the yard.
 
+As more customers and contractors use AI to plan and compare work, which suppliers will those tools be able to reach? An independent lumberyard may have the stock and the skill for a job, but no digital way to receive the request and answer it. [Store Two](https://github.com/GeorgePlattDemo/Store-2) explores how a yard could respond automatically through an agent, under rules it sets, while retaining control of its inventory, capabilities, prices and commitments. Today its rules answer in a modeled two-yard exchange; the agent is proposed, not built.
+
 In [One deck, two deliveries](https://github.com/GeorgePlattDemo/Store-2/blob/25aa7df4cf118bc822235ff1b2c822c8d139e238/DECK-CASE.md), a modeled $313 preparation charge saves the contractor $182 if the crew recovers eleven hours at $45 per hour. Recover only five hours and the contractor loses $88. The yard’s modeled $152 gain becomes a $198 loss if it displaces $350 of other work.
 
 ### What would count as success, or a reason to stop
